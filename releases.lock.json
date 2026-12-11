@@ -7583,6 +7583,12 @@
     "repoId": 1492716355,
     "firstSeen": "2026-12-11T20:19:13.069Z"
   },
+  "j-hernandezinzunza.stacked-prs@0.2.1": {
+    "commit": "cc7a7c72933e2d3c01273393998f3db67462c3a0",
+    "contentHash": "4ce3d8d5c62204c25875910d8aa8f92d21fa54dea9d9c3df508098c34c64e35d",
+    "repoId": 1492716355,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
+  },
   "j-nack.needs-review@0.1.0": {
     "commit": "e68ada955b52df20ab2ac561e5afef0dd4901313",
     "contentHash": "f76903fc507eea8e97a4afb9cd085a95f8ca0615708ff623a6a54e573b655d51",
@@ -9029,6 +9035,12 @@
     "repoId": 1491643494,
     "firstSeen": "2026-12-11T06:10:05.961Z"
   },
+  "lifegood-acc.3d-modeler-precise@0.16.1": {
+    "commit": "b06b8e3f86ed07c94113780771872d9286c722a3",
+    "contentHash": "d1c8c556a85af3b43076723dcd896b088694e10a96b2f4d744707370d9caab7c",
+    "repoId": 1491643494,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
+  },
   "lifegood-acc.3d-modeler@0.13.0": {
     "commit": "f3a5f845acb9c6ad5312ae72eed38aef2f11e4dd",
     "contentHash": "b0a0bbc9fa70aa647f253d10ab9bda49a2467a2fa4ee5c0cfe7e79c466c8da76",
@@ -9059,6 +9071,12 @@
     "repoId": 1469140011,
     "firstSeen": "2026-12-11T06:10:05.961Z"
   },
+  "lifegood-acc.3d-modeler@0.14.4": {
+    "commit": "46db9c97e7e00dbca65fed20f92805594e38d094",
+    "contentHash": "2e5400f99383c7a67249c639c1f3e94ee4b56557c3954082bb6e4bf86a2dfe19",
+    "repoId": 1469140011,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
+  },
   "lifegood-acc.model-viewer-3d@0.37.0": {
     "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
     "contentHash": "5f3cf549d99535af1e405d42d6a1c220e25ba005cf6e44f9d15d7c221900e0d0",
@@ -9083,6 +9101,12 @@
     "repoId": 1467266502,
     "firstSeen": "2026-12-11T06:10:05.961Z"
   },
+  "lifegood-acc.model-viewer-3d@0.38.3": {
+    "commit": "91f409c7e6adcfd5bf7aca01120447f66703abca",
+    "contentHash": "39ae76a8932261e22f3f7fe31eb4e1e4c0ab569fd7165a055e557dd092d63ba7",
+    "repoId": 1467266502,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
+  },
   "lifegood-acc.step-viewer-3d@0.35.0": {
     "commit": "049d8a35b02ab89a56c226536f06f3127ea6e156",
     "contentHash": "1c7678cc6f893e82e4821302a1c3b988ad8f5540df7aa183f24b7bb643a86620",
@@ -9106,6 +9130,12 @@
     "contentHash": "1ce00b9cf77cf7a76857300e3fb418395ca73cbc4cacd268ed39c0e771912f20",
     "repoId": 1467266834,
     "firstSeen": "2026-12-11T06:10:05.961Z"
+  },
+  "lifegood-acc.step-viewer-3d@0.36.3": {
+    "commit": "4d00239b3f662279876d4716e01c2a071b20cd4e",
+    "contentHash": "9cc7eecdf86b8dd541de9a537857d8f712176631a1ce89150a65bc556d4e60f6",
+    "repoId": 1467266834,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
   },
   "lilykos.design-canvas@0.1.0": {
     "commit": "80f7f24fb08141c8cc5612ec27eb7a8ea304fc99",
@@ -11758,6 +11788,12 @@
     "contentHash": "3d87710eb847f68ab497eb753535626d5e8d1d40e931292bcd5cdc73352f2680",
     "repoId": 1487428674,
     "firstSeen": "2026-12-11T20:19:13.069Z"
+  },
+  "n9896027.doctor@1.4.4": {
+    "commit": "c162565c8ecd85f6f8d8bfe50c10c6af4278ec0a",
+    "contentHash": "15d027f2151cfdc5279a0dc900dcebf704849ee8df120d207f333acdaed7d178",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
   },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
@@ -16024,6 +16060,12 @@
     "contentHash": "b8ecd9d44002f75aeac265af3de9952c3cabf9327b8cd6ff010c440f52a70e75",
     "repoId": 1471790793,
     "firstSeen": "2026-11-25T13:42:41.954Z"
+  },
+  "thephani.sf-deploy@0.1.0": {
+    "commit": "fb888ed7ef70f9e114c2b220b6de4ce29125ef33",
+    "contentHash": "6732f09d2f20a0f8a8680e53ee3b5fb091a386645374609b093dd4da148a8a6b",
+    "repoId": 1493232323,
+    "firstSeen": "2026-12-11T22:10:40.583Z"
   },
   "thes1ngularity.thread-card@0.3.0": {
     "commit": "d5b62c793162f115d01f76bbc1148b626f6d32ef",
