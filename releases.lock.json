@@ -3971,6 +3971,12 @@
     "repoId": 1493998635,
     "firstSeen": "2026-12-12T14:43:19.878Z"
   },
+  "davidkellogg032290-collab.nem-obsidian@1.1.0": {
+    "commit": "4b65a252d12969f30858de3fc1c6206e62874436",
+    "contentHash": "76f0d715b352cbc1ec0608a4bfb3ae31d7fc13d1d94052656575f12d6dfe6418",
+    "repoId": 1493998635,
+    "firstSeen": "2026-12-12T15:17:33.310Z"
+  },
   "davidseptimus.armada-theme@1.0.1": {
     "commit": "0be84d4ac01eec07bec7d755a58de9d179e86579",
     "contentHash": "f921f1df93427ae0e3511dc25ea3a791b53d4e69d5d89c2414815de64002cc92",
@@ -17939,11 +17945,23 @@
     "repoId": 1486643175,
     "firstSeen": "2026-12-09T11:18:59.544Z"
   },
+  "woyun520.artifact-stage@0.3.1": {
+    "commit": "971a3aeb7cbc73075e93afd08ea165b421bef888",
+    "contentHash": "635d2ad1f1af787831169cd3970c352632175ff677c699c4687e3c0edcf3d025",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-12T15:17:33.310Z"
+  },
   "woyun520.disk-cleaner@0.2.0": {
     "commit": "c07f682007ea41e307076b0726928a3955ce69c5",
     "contentHash": "4151f65721d1c959a1f1cd0c36ce8afe57bbcc0b4eb6088b22ef16b92bbd6b49",
     "repoId": 1486643175,
     "firstSeen": "2026-12-09T10:37:00.897Z"
+  },
+  "woyun520.disk-cleaner@0.2.1": {
+    "commit": "971a3aeb7cbc73075e93afd08ea165b421bef888",
+    "contentHash": "52ccbc2123f85a6fbbdd93b8605d4916f28eab38b0b62015a734405b57d8560b",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-12T15:17:33.310Z"
   },
   "woyun520.grok-bot-direct@0.6.0": {
     "commit": "aeff8fbe595cbd6a4c6ab0f6ec633521028a6beb",
@@ -17956,6 +17974,12 @@
     "contentHash": "157856f51d163598b08584d5548b77dea6b2d31bb6529da009c03a0725e3b1cf",
     "repoId": 1486643175,
     "firstSeen": "2026-12-11T05:45:18.720Z"
+  },
+  "woyun520.grok-bot-direct@0.7.1": {
+    "commit": "971a3aeb7cbc73075e93afd08ea165b421bef888",
+    "contentHash": "8c373bb03066fae16255e641b2a2cc52035d1cfc8323032be4d00b01253991ad",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-12T15:17:33.310Z"
   },
   "woyun520.muse-browser@0.7.0": {
     "commit": "aeff8fbe595cbd6a4c6ab0f6ec633521028a6beb",
@@ -17974,6 +17998,12 @@
     "contentHash": "dcea1494ff4996caabed74aac7dc18a74baaccdd8f24463e312f72c5c60713c4",
     "repoId": 1486643175,
     "firstSeen": "2026-12-11T05:45:18.720Z"
+  },
+  "woyun520.weixin-bot@0.1.1": {
+    "commit": "971a3aeb7cbc73075e93afd08ea165b421bef888",
+    "contentHash": "8931010990a7d8c1fec4500cdee574bd0718a4be4c5925a7c25134581c1ea831",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-12T15:17:33.310Z"
   },
   "wqliang.wecom-bridge@1.0.0": {
     "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",
