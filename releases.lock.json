@@ -7325,6 +7325,12 @@
     "repoId": 1490255841,
     "firstSeen": "2026-12-12T18:45:15.779Z"
   },
+  "huynhhuy1401.agent-inspector@0.2.2": {
+    "commit": "4ef8ff2db9c251cde4d7b7f56c1aaa200a152470",
+    "contentHash": "c887bc1aa51f4ee12828b76eadef87843e860f94e78d5287d53f6f8008793a31",
+    "repoId": 1490255841,
+    "firstSeen": "2026-12-12T20:18:25.366Z"
+  },
   "hyein-cbio.openrig-for-orca@0.1.2": {
     "commit": "9f1be20e8c518eca9316f6f66cc83e62e07970b4",
     "contentHash": "171d7e56974068115d5a95b9d0e45a0f7da4ca2a190b7c7fe8381d22993590ef",
@@ -10162,6 +10168,12 @@
     "contentHash": "d72b5b364b9a10c115cda83144ddda0cff3642289cb928964a54e0cda26779ba",
     "repoId": 1481249600,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "markup-carve.carve-preview@0.2.1": {
+    "commit": "7970ece9c567389594aeaa803570479b58ad3d3f",
+    "contentHash": "9b7bde6bd2786d04215ff605b7372e195070637bae1581db25125e3f29e8877e",
+    "repoId": 1481249600,
+    "firstSeen": "2026-12-12T20:18:25.366Z"
   },
   "mars-crater.jsonnet-syntax@0.1.0": {
     "commit": "7a65d0697fc9b3154b5e74baa2f5e21dc824003e",
