@@ -4625,6 +4625,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-11T02:26:18.639Z"
   },
+  "duegin.ensemble@0.5.18": {
+    "commit": "92c8b60f3b661c4513b9a68a31dd418eb7c70c14",
+    "contentHash": "bf3ed9f4e4f63d56481d30bed45fe8c0058c0bd8a015a58c1f6b6a272ec2933d",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-12T01:48:19.673Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -11321,6 +11327,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-11-26T16:42:41.570Z"
   },
+  "moilolon.notes@0.21.0": {
+    "commit": "d0856fb4820bc59025a5b3b185fa0451bb2bc12c",
+    "contentHash": "34124aacae942a9d37e644bbd517fcbe1777faa8e13a2a62bf661a7590e7d44b",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-12T01:48:19.673Z"
+  },
   "moilolon.notes@0.3.0": {
     "commit": "627bb330460607cc59acfbc17d822ac36339ce1a",
     "contentHash": "0fab9c633f296168d28a5ebdf48cb9ba688c3270fc7076b769238178b2aa22b9",
@@ -11380,6 +11392,12 @@
     "contentHash": "9ee87d1fa67bf8bd326f4da56ff5eea168d1b8c3f25226fc0dac0def24d0d72b",
     "repoId": 1473108793,
     "firstSeen": "2026-12-12T01:09:26.793Z"
+  },
+  "moilolon.sfcc-tools@0.11.2": {
+    "commit": "1ef34ba80bff1e56c63093425328336ebe01f295",
+    "contentHash": "9961d39199fc55d7585d260823674e0ca5f7aea32570c788128ef40db2f6c1b2",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-12T01:48:19.673Z"
   },
   "moilolon.sfcc-tools@0.4.3": {
     "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
