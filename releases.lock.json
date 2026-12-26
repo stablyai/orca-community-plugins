@@ -1193,6 +1193,12 @@
     "repoId": 1484884909,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "agenticworkflowprotocol.awp@0.1.0": {
+    "commit": "9dd6f26b603639b4540481b65338de9b2bb2a37d",
+    "contentHash": "e08d4f06b5597fd1b06b5adc5667bad333ea185643355aa24a3bb8777278d19b",
+    "repoId": 1512960818,
+    "firstSeen": "2026-12-26T20:42:35.431Z"
+  },
   "agimaulana.acp-bridge@0.2.1": {
     "commit": "1d64eef8bbc98499231aed09db618867a7f6b7b3",
     "contentHash": "1d2798b84a94014cb977428900acaa833813e8debd19e16dd6aefd4ca5329e40",
@@ -15917,6 +15923,12 @@
     "repoId": 1508796617,
     "firstSeen": "2026-12-26T18:10:31.200Z"
   },
+  "jaylooloomi.cloud-tasks@1.3.4": {
+    "commit": "2ebecda3992d5275ea562211d50dd98f9937b786",
+    "contentHash": "50c3c3eff4c104f0f0d82c468987b8b144ebb97ecc4a2d0c3d596acc64387c76",
+    "repoId": 1508796617,
+    "firstSeen": "2026-12-26T20:42:35.431Z"
+  },
   "jdflament.coordinator-board@1.1.0": {
     "commit": "efd32d89c7e31f546865d5c55d24034b8e1a6aef",
     "contentHash": "13c407f57ad7f7ec25879897e4c63355139ff69d3a18c191c796048610927ebc",
@@ -19271,6 +19283,12 @@
     "repoId": 1501338196,
     "firstSeen": "2026-12-22T23:08:25.675Z"
   },
+  "llima.craftar-graph@1.2.0": {
+    "commit": "8094f2497964dcd41830599624529c45766b19b5",
+    "contentHash": "c28f7542a4b73773b95459dc38ed3672e9292d3faf5cd2106ae8dd5ad69c1e7f",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-26T20:42:35.431Z"
+  },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",
     "contentHash": "cac70e76e163ee48745b49506d8cb550a740981ee279d8fc0638a72dbcbb5825",
@@ -20938,6 +20956,12 @@
     "contentHash": "8e9dd9099567b145a81e45b21582f8612d7df5e4abc84f8b3cdc6643429c8448",
     "repoId": 1486323744,
     "firstSeen": "2026-12-25T17:15:18.530Z"
+  },
+  "matrix7095.owlgate@5.3.10": {
+    "commit": "0f0ceeac6bbc5986abaa3075dad47a628197032b",
+    "contentHash": "fa9f3721302e39bb3743a49f4825e1ca50a2d1c0ddb33a8b40bc2f9a1e72794c",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-26T20:42:35.431Z"
   },
   "matrix7095.owlgate@5.3.2": {
     "commit": "bb06202532b95ca4eed8b96344cfd4d9f81b8ab4",
