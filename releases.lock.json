@@ -1271,6 +1271,12 @@
     "repoId": 1469923966,
     "firstSeen": "2026-11-24T09:43:30.392Z"
   },
+  "aimark-dai.newyear-lanterns@1.0.0": {
+    "commit": "327ad395785a6b58ae703af085fdccae59d2a6c2",
+    "contentHash": "37375583830d86e3e279c3406649c3eb9757ef3c28c213d0527d9ff2c52a57f8",
+    "repoId": 1512419384,
+    "firstSeen": "2026-12-26T11:22:19.393Z"
+  },
   "aimark-dai.wechat-direct-bridge@1.0.0": {
     "commit": "2b14f91d4ea60dd59258b00cffa6c776a20c65bf",
     "contentHash": "786e70e9f97cac7a932e8358a966d6cdd4d96275f223708f8b4a53b34951e511",
@@ -20609,6 +20615,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-26T09:17:34.956Z"
   },
+  "matrix7095.owlgate@5.3.7": {
+    "commit": "56ff65c5342fa3d9f9978452832cc4a2c99cd03b",
+    "contentHash": "b3180b1de4593dad185175a2e4a2748ac7b741b69dfcfe5ce53f8f3e68f13f82",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-26T11:22:19.393Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -34090,6 +34102,18 @@
     "contentHash": "82a912a29a29334e555632fd3a37e21f241bf81f52a00f2b7ff4e4cce79529ab",
     "repoId": 1503376216,
     "firstSeen": "2026-12-22T08:09:31.080Z"
+  },
+  "wuduozhi.feishu-bridge@0.5.3": {
+    "commit": "b1942780fae23ae5d1df034f21548a7082098a3e",
+    "contentHash": "e1b5c0a218eea754bed3c0a06eb42e82ef17272103cb012d74d8399e0298af83",
+    "repoId": 1503376216,
+    "firstSeen": "2026-12-26T11:22:19.393Z"
+  },
+  "wuduozhi.wechat-bridge@0.1.1": {
+    "commit": "49094bf58cdba1a5f40ce7f190b80c9dc7b9c284",
+    "contentHash": "895daf461ac20d7f7653b541a576c441c54994cbc44d83ae9a136572acda9e6b",
+    "repoId": 1512447470,
+    "firstSeen": "2026-12-26T11:22:19.393Z"
   },
   "wuh15.devloop-monitor@0.1.1": {
     "commit": "7b42c4364d933f71d4755f0bbb664397b791500e",
