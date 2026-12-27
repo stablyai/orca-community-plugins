@@ -4895,6 +4895,12 @@
     "repoId": 1505571680,
     "firstSeen": "2026-12-27T16:10:42.184Z"
   },
+  "braposo.boatyard@0.21.3": {
+    "commit": "cd5fa4dabaac29a6109509edb3e7885cadcd01a6",
+    "contentHash": "b943a32d17428137355fd3b7ea36b4f6cdf0f130fbad65ec956e129f5f137a0f",
+    "repoId": 1505571680,
+    "firstSeen": "2026-12-27T23:13:40.372Z"
+  },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
     "contentHash": "8d4b924c2f290b17bd58455167f7665348b1aeeac8186dd241c7fd86b6b03d8b",
@@ -25871,6 +25877,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-27T22:42:26.579Z"
   },
+  "octavioserpe.pr-review@0.8.0": {
+    "commit": "0e42ecb9fd9d80d1d95aad3618630041db913ffb",
+    "contentHash": "d64d9d29e0557dfa2a7826993a6fce3d775fc19fba9de3f9e6a416e889ec0e34",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-27T23:13:40.372Z"
+  },
   "oddieradhie.delivery-desk@0.1.0": {
     "commit": "79f74358d0c624d634018bd20e60182a257306b3",
     "contentHash": "9fd81ddb944f12451278345ce170c705e03eb5ba49c99ecf93adb8d07ee85b10",
@@ -37457,6 +37469,12 @@
     "repoId": 1492585629,
     "firstSeen": "2026-12-23T18:18:27.190Z"
   },
+  "yohaneowo.grill-me-orca-sync@0.1.2": {
+    "commit": "260f044374335bfb10841e7d67ee0e9a963f479e",
+    "contentHash": "8edebbf7c391d9698114c370b382f3e0c10a802499d9ade2bd93797c4dc672fe",
+    "repoId": 1492585629,
+    "firstSeen": "2026-12-27T23:13:40.372Z"
+  },
   "yohaneowo.pstack-orca-sync@0.1.0": {
     "commit": "c80a8f8d095c10b2f46782f37a70687b1567aed9",
     "contentHash": "fde5d5f766783b46459ba8e2fc7f44c99a3aa5b908317f1f2dbb1f4d29673fe7",
@@ -37510,6 +37528,12 @@
     "contentHash": "4075df09a1a1b09803023423b6ab15b2b500aa2b781a335f0100fe941a38ccb2",
     "repoId": 1470983035,
     "firstSeen": "2026-12-18T18:17:57.634Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.9": {
+    "commit": "bffc31fed094cf5548e60653eb60ccab06fbaee4",
+    "contentHash": "36a8d91744939cd650aa1cfe4c6c4db2a58713fc84caf7167249eb7299d6d9e0",
+    "repoId": 1470983035,
+    "firstSeen": "2026-12-27T23:13:40.372Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",
