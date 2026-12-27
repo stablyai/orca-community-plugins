@@ -23687,6 +23687,12 @@
     "repoId": 1480025533,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "moddsi.maktab@1.0.0": {
+    "commit": "3d2295cc23c764317b8795ab43b20baaa49f8308",
+    "contentHash": "d040c98b10854ba6c4369e3cfc6b7d5a82d8c49ce5fb0e4e71d2a560587a3740",
+    "repoId": 1514373852,
+    "firstSeen": "2026-12-27T23:42:24.821Z"
+  },
   "modeverv.push-to-talk@0.1.0": {
     "commit": "fe23f640404426bd2ef30155e78e6bda43d8f009",
     "contentHash": "7b9f6d53fcce86db2be4152f78dabdcddf94c68e267b9e58df4597b7063907b9",
@@ -29495,6 +29501,12 @@
     "repoId": 1509571883,
     "firstSeen": "2026-12-26T04:42:52.318Z"
   },
+  "s486tt-ship-it.read-aloud@3.10.4": {
+    "commit": "d6aa7b54f7ca748a1fbb06721d23b052a6fc4154",
+    "contentHash": "80b50a4544a197728bb9736c0d224ceb81dab68427a901a24b310a4bb410ad03",
+    "repoId": 1509571883,
+    "firstSeen": "2026-12-27T23:42:24.821Z"
+  },
   "s486tt-ship-it.read-aloud@3.9.0": {
     "commit": "c357485b23447f0ae3eb9090e8affea4f447b211",
     "contentHash": "0c30cab327c542119f6b1f9da893683a6ef3cbc58eebd0fada1c21c51d58111f",
@@ -32926,6 +32938,12 @@
     "contentHash": "7828c1af4d95b816f635919b30e490868c9bc80cd84854432b8dc13399a05984",
     "repoId": 1181952751,
     "firstSeen": "2026-12-27T22:17:39.745Z"
+  },
+  "the0807.git-graph-plus@2.0.1": {
+    "commit": "fdf5c88bbfa3488fa9a233e6300f24a556db4bfc",
+    "contentHash": "4bb9607f6137848b42663780a3daaa0ee44f5fab628d6b6998a22dc682ec44a5",
+    "repoId": 1181952751,
+    "firstSeen": "2026-12-27T23:42:24.821Z"
   },
   "thegram-one.thegram@5.19.0": {
     "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",
