@@ -5735,6 +5735,12 @@
     "repoId": 1450002101,
     "firstSeen": "2026-12-25T15:09:58.135Z"
   },
+  "cccat8059.hol-light-syntax@0.1.0": {
+    "commit": "e7cd4ae2ff8d0ce65732650553e019a81cce5e33",
+    "contentHash": "ba70f6bad479c2ad5f689816369863883372ce248df0af0aedccc199229145d2",
+    "repoId": 1514881030,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
+  },
   "ccmax-ai.quota-monitor@1.0.1": {
     "commit": "5148406153f56c1cdcb8080199c154ed53d03054",
     "contentHash": "9880effe589e222516d05374fac88094c3bae96f16e3660562be046bd3f9378c",
@@ -7312,6 +7318,12 @@
     "contentHash": "f069bc6c22a38f3632e8fe3004e5f8676b7eb6aa01f0dfc22fc5dc76b39a3164",
     "repoId": 1499593616,
     "firstSeen": "2026-12-23T07:16:54.931Z"
+  },
+  "clinkbillcom.agent-pay-plugin@1.0.4": {
+    "commit": "97607004241d82c74a8d333f5f70e0fddd07769c",
+    "contentHash": "2c8460e3fb72a45ec62afc71812a0f4d412f53dcec5a9086c617ce5696caf800",
+    "repoId": 1509502749,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
   },
   "cmdaltctr.openspec@0.2.0": {
     "commit": "f3b786daa9982def80bfde7ef4436001cea29112",
@@ -15509,6 +15521,12 @@
     "repoId": 1514841107,
     "firstSeen": "2026-12-28T08:42:50.390Z"
   },
+  "icodelifee.agent-deck-plus@0.14.1": {
+    "commit": "6bd44b7c8d26c8790a306a14a85e04cb773013c7",
+    "contentHash": "260f8e6b81b9a9ec893ec7dfd5f93bfaea97353fb51c266192d32eb97b739ea0",
+    "repoId": 1514841107,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
+  },
   "icodelifee.dither-glass@0.5.0": {
     "commit": "e13f611897567660240044d42424e1fe083695ce",
     "contentHash": "299a5b932c1ffc9ad0917955e62bfe3e7e0324e9ace97c84ca56be8db579ca4d",
@@ -18515,6 +18533,12 @@
     "repoId": 1496444367,
     "firstSeen": "2026-12-14T16:08:22.832Z"
   },
+  "kukukakiki.activity-trace@1.0.0": {
+    "commit": "5bbcf12a7e548fd8604a9340204e2fb9ce05914b",
+    "contentHash": "4057febf3ff2139f6a7deb1ec330e49ed1ea0cd0892045f997864ba4d7bc2a8c",
+    "repoId": 1514854990,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
+  },
   "kumopixel-studio.yunxiao-panel@1.0.3": {
     "commit": "53e70862c94d18600d5418633ec70ce850ab159f",
     "contentHash": "dfb17e19047c40139ce07739a8ac09c1bf966555c20f1a9476626f8fcd3dddd0",
@@ -18634,6 +18658,12 @@
     "contentHash": "5ad16d3614f0bcd85f7f1a25208c3abe92bb29e9e6b9463767f0ed2293236a33",
     "repoId": 1501355685,
     "firstSeen": "2026-12-18T06:08:25.192Z"
+  },
+  "lazarus-glhf.notify-bridge@0.14.1": {
+    "commit": "3e625b661c6c5802296221682d5c64728d5c01f2",
+    "contentHash": "e63e3518463d608ceceed8d23924037a1fb2a0f943f52bd81889967b3e36efa1",
+    "repoId": 1506937452,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
   },
   "lazy9sascha.p-999k@0.2.3": {
     "commit": "3468a8e23efe3b2c9ae0377dae9e14cdb3353da4",
@@ -20176,6 +20206,12 @@
     "contentHash": "2327af3c528cd01b6708089b821f90d6cbc31bc503cafaf1f616b1f6a59e0a75",
     "repoId": 1510875518,
     "firstSeen": "2026-12-25T03:08:30.598Z"
+  },
+  "liuzhengliang.sdd-dashboard@1.7.8": {
+    "commit": "f13f120404e2243bb868e1614f101035b7bee569",
+    "contentHash": "1e58c7125356dabe3c8bce43d9e541cce77ac9e8bcabf195f79052ebb4918676",
+    "repoId": 1510875518,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
   },
   "liwiec.token-pulse@0.4.1": {
     "commit": "7ced74d73e59cfa605d15cfce95888d8d63c33ca",
@@ -23536,6 +23572,12 @@
     "contentHash": "6c16433ec7289104634b9d0c50040dc4af14c25a89b388842260e64fcf00f7cf",
     "repoId": 1501476737,
     "firstSeen": "2026-12-28T02:42:51.594Z"
+  },
+  "ming-log.codebuddy-credits@0.8.1": {
+    "commit": "56368b956d59989bc3f8c4755719792a2da9f2d1",
+    "contentHash": "0949e17cf65a207052cd2c4801ad5a5115f5d1368bf5029b55387076fec67152",
+    "repoId": 1501476737,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
   },
   "mingi6292.emulator-panel@0.3.0": {
     "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
@@ -31498,6 +31540,12 @@
     "contentHash": "8f7b7cdff83eb7886e56702f290c006969aee73b6be098ea8001167f5883d6b2",
     "repoId": 1492253951,
     "firstSeen": "2026-12-27T16:20:43.829Z"
+  },
+  "shienaz.quiver-todo@0.3.3": {
+    "commit": "4b146408fd9711aa392ade34836e45b8bfdcd679",
+    "contentHash": "2c7975717992b925b4e0f27990a092d4e8b96a25a022bf78f3f413aa8aa7ab79",
+    "repoId": 1492253951,
+    "firstSeen": "2026-12-28T09:10:20.513Z"
   },
   "shimabox.orukai@0.6.1": {
     "commit": "2fd9276d751d328d151b9ba31607df292a8c01f5",
