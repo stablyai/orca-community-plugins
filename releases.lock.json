@@ -1499,6 +1499,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-26T02:42:33.805Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.324": {
+    "commit": "1913188da38cbe86f56c61954c233167d3a3a68b",
+    "contentHash": "0b8f6940e74b06573763c4ebfa188aa5a2bd508068b39d9f75fb98e319eb4a3c",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-28T02:21:19.666Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -4480,6 +4486,12 @@
     "contentHash": "a9e4d6a7567ff2c5dfc89ba3252d3b9ad78b8e8dba565d6705eb907893386de7",
     "repoId": 1487088738,
     "firstSeen": "2026-12-23T04:18:28.541Z"
+  },
+  "bjorne1.project-tasks@0.3.3": {
+    "commit": "8f69aeaffc314c3cd46162155dd0da1baefa9ca7",
+    "contentHash": "264344201e2b07c995ee6272b7d6e9834974be0e36c042229dde79b223a1733d",
+    "repoId": 1487088738,
+    "firstSeen": "2026-12-28T02:21:19.666Z"
   },
   "blackfyre.blackfyre-theme@1.0.0": {
     "commit": "ed5eb0765915ff186d9ca940f7a37603dd802d17",
@@ -11939,6 +11951,12 @@
     "repoId": 1501704041,
     "firstSeen": "2026-12-22T14:42:42.059Z"
   },
+  "fhat-dev.latex-workshop@0.2.8": {
+    "commit": "31e306f7ed6bcbb17d07f94e0cee2e9163bf7426",
+    "contentHash": "4c2cd3e161436f23f86b3b63608fc61e93557aeb545f9fbd4c2de7f5a80cc45f",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-28T02:21:19.666Z"
+  },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
     "contentHash": "d938b2adfbce0164db0f4b779a97df3ea4b3dcac3ba524758ceb49e6f0ff4fa4",
@@ -13774,6 +13792,12 @@
     "contentHash": "e769d5a4839794c44ec311b63cadc220d41d077ff11def9d5182f5d3aa2fdc19",
     "repoId": 1511006101,
     "firstSeen": "2026-12-28T01:43:34.647Z"
+  },
+  "gz-ai-native-dev.commerce-mcp@0.1.7": {
+    "commit": "cb45b7f8bfab21aa135c703daf187b90f35dce00",
+    "contentHash": "1e9536a8dc69e9753476e10818aa4cf50d76c2b22d7506b42f38209c39e6c833",
+    "repoId": 1511006101,
+    "firstSeen": "2026-12-28T02:21:19.666Z"
   },
   "gzimbron.svelte-syntax@1.0.0": {
     "commit": "f758c2c793c61201ea7ec19c99d0cfffff709a5f",
