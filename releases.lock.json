@@ -5501,6 +5501,12 @@
     "repoId": 1516139172,
     "firstSeen": "2026-12-29T08:28:17.769Z"
   },
+  "bryanyue.gemini-bridge@0.1.3": {
+    "commit": "808bd418f4fc0170f719be154b0ef07d5374e55b",
+    "contentHash": "d9a410aa9b43b415e33d474acafddf6dcadac56042a621e38fa90c1d7b28472b",
+    "repoId": 1516139172,
+    "firstSeen": "2026-12-29T08:43:35.007Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -6034,6 +6040,12 @@
     "contentHash": "1f15e4e3dab9ca8a856d090a94a9f9297f52bfc8e9eef577ba6366f08a86dc50",
     "repoId": 1450002101,
     "firstSeen": "2026-12-25T15:09:58.135Z"
+  },
+  "cccat8059.cryptol-syntax@0.1.0": {
+    "commit": "04159adc6aa68ae643cf15e191a309a991c63fdc",
+    "contentHash": "983e291f2963067d5210e9086c2c768fb08918e9e50efa47b024959eb15d533e",
+    "repoId": 1516317630,
+    "firstSeen": "2026-12-29T08:43:35.007Z"
   },
   "cccat8059.hol-light-syntax@0.1.0": {
     "commit": "e7cd4ae2ff8d0ce65732650553e019a81cce5e33",
@@ -36922,6 +36934,12 @@
     "contentHash": "12bc3672319ec147517cf63662c69934bf087a39a179bb2bf09e5251bc7be927",
     "repoId": 1516183993,
     "firstSeen": "2026-12-29T06:46:24.687Z"
+  },
+  "wdblink.cstnet-mail@1.0.1": {
+    "commit": "f6cf0ac33a952f9adf0319fd63d615a072ba84da",
+    "contentHash": "302f2a22059480e32cbb07599b9c82a3feed36226451e82c4e1ccaad1901e747",
+    "repoId": 1516183993,
+    "firstSeen": "2026-12-29T08:43:35.007Z"
   },
   "wds980312.dingtalk-personal-copilot@0.1.0": {
     "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
