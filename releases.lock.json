@@ -1643,6 +1643,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-28T02:21:19.666Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.326": {
+    "commit": "4e84cdc20ea9a6a241558ed1c56b16554068f794",
+    "contentHash": "10204f1fe53e361eca6e66065336111f7c61c245902b3ec92a56b3107ec20f4b",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-29T19:12:13.739Z"
+  },
   "aitimos.tuitui-bot@0.2.7": {
     "commit": "9625aeb866964bc773148619c810123ddb96db09",
     "contentHash": "9d7bb22714bc82d7072063766d444e10407a84b96183035b3c1b9b2d1e0f7092",
@@ -19751,6 +19757,12 @@
     "repoId": 1496325789,
     "firstSeen": "2026-12-26T09:07:42.073Z"
   },
+  "klaycuwy.skill-loadout@1.3.4": {
+    "commit": "ce2aebc3de250663a03f1ab42c09a234a2090fff",
+    "contentHash": "56c48094a075fa24aa5a71e1997d81e5f5e7f2382c8dce6ff3110beb738f13da",
+    "repoId": 1496325789,
+    "firstSeen": "2026-12-29T19:12:13.739Z"
+  },
   "klcd.agent-permissions@0.1.2": {
     "commit": "11ac84fafdfb42b9d87b1166e3b62dc707b34bfd",
     "contentHash": "ed6a9a113ac200cbb2890f20b231d4e39500a16968a4923fb6f6487e65060c07",
@@ -23818,6 +23830,12 @@
     "contentHash": "0b7f31a6e6f3fe0c5cac433e29c61967af6ccb008dde1ea45411a91c377a763f",
     "repoId": 1486323744,
     "firstSeen": "2026-12-29T16:42:05.279Z"
+  },
+  "matrix7095.owlgate@6.0.5": {
+    "commit": "9d6ff15fb899a5d85d3f04166970ac75e183b274",
+    "contentHash": "151b0f6483866e88d972f4f0deb59efff9bb312a410c2870bb2874fd786ce97d",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-29T19:12:13.739Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
