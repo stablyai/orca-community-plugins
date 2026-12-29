@@ -4325,6 +4325,12 @@
     "repoId": 1454195013,
     "firstSeen": "2026-11-12T09:11:14.306Z"
   },
+  "bautistapessagno.calendar@0.4.0": {
+    "commit": "512567d263c96fe9eec790c7b679669cc10524bf",
+    "contentHash": "1f4b6edb9c360a0959c3444edf18a2b75075c578fe4fae867d5af390af450374",
+    "repoId": 1454195013,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
+  },
   "bautistapessagno.capture-studio@0.1.0": {
     "commit": "d3d3bfd56caea0c37d2d9739a7951e034c92c06f",
     "contentHash": "b7513d25744064e306fe78ac4505e51ff8e9f4e5f68973a911e8e1d6640a3d88",
@@ -5489,6 +5495,12 @@
     "repoId": 1505571680,
     "firstSeen": "2026-12-29T13:11:51.816Z"
   },
+  "braposo.boatyard@0.27.2": {
+    "commit": "46e48496da0455594b457b18888865020fc626bb",
+    "contentHash": "46ebb21cd1edd194bfb97e04f96801a0ca68f2403dc7423d833132f558c0392d",
+    "repoId": 1505571680,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
+  },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
     "contentHash": "8d4b924c2f290b17bd58455167f7665348b1aeeac8186dd241c7fd86b6b03d8b",
@@ -6046,6 +6058,12 @@
     "contentHash": "6246576925040039c32e35e00fcddd79a5ec2f7713d010a3eaf984bc2948c9fb",
     "repoId": 1515838214,
     "firstSeen": "2026-12-29T02:08:41.065Z"
+  },
+  "carloss616.swap-accounts@0.2.2": {
+    "commit": "92bd28331f4dfd4aee0103cfbf2cfbbbd381cb07",
+    "contentHash": "9022b7e9101da54144c06e830e6112ba405b1f8c1f5f762f14ca1dd05c4c05e1",
+    "repoId": 1515838214,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
   },
   "cartodb.shortcut-for-orca@0.1.0": {
     "commit": "c07a05f0da0fae4caa8e93d770f8376e5922e24b",
@@ -8698,6 +8716,12 @@
     "contentHash": "4e23cb57b35513d4a6d00fb2c7840680d495e87e3fc1d5cc1c61223f5963f2e0",
     "repoId": 1466873134,
     "firstSeen": "2026-12-29T13:42:23.626Z"
+  },
+  "cryptosecco.regia@0.12.6": {
+    "commit": "f67920041aa5764bb39e74941a6712f49379077a",
+    "contentHash": "2cce16fba5e991ce9222d945f37ae4874c23ba493cdc27ee95303ef47522b227",
+    "repoId": 1466873134,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
   },
   "cryptosecco.regia@0.8.0": {
     "commit": "85f53754ef64fc9c11611f07dd4f14cc1068f5fa",
@@ -24707,6 +24731,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-07T07:15:20.932Z"
   },
+  "mfjramirezf.loose-ends@0.13.1": {
+    "commit": "24365ae41effcdac593940798836bd79618f4c62",
+    "contentHash": "baaa0cb62f5c5982be389ad10272e6e1e490e7767f33ab69af6784be02d000f3",
+    "repoId": 1516720194,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
+  },
   "mgj96.claude-usage-miner@1.1.1": {
     "commit": "b72b1471461893c2f96fc1c554668b098a072882",
     "contentHash": "10677292a5b6bac562ea873798690590ffa9a7012274741f0aac8a78584f4596",
@@ -32465,6 +32495,12 @@
     "repoId": 1446721393,
     "firstSeen": "2026-12-29T11:42:39.733Z"
   },
+  "satangbudsai.git-control@0.29.3": {
+    "commit": "c0248507c602aaf5cea4e7fc01a908dda7b5eb68",
+    "contentHash": "4dc80310fbb3502bebf6fe638a768f52b37ac15f3c457b4ad0a21bab333aa39e",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
+  },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
     "contentHash": "60a2104bc4ef2e338672cb61aa392cb41ca076893044d13bfbdc8e6fa817d713",
@@ -38200,6 +38236,12 @@
     "contentHash": "9e9ce1af9492f1b70d605bd1c6a461121f1ff4643866b343e8f790e69e8c56df",
     "repoId": 1509531611,
     "firstSeen": "2026-12-29T09:28:32.934Z"
+  },
+  "williamscohen.agent-island@0.2.6": {
+    "commit": "37008189142cdb7f9546ac33d88ef2f42b7fd82a",
+    "contentHash": "5006f87c387d4c6df54b15d34e9e9ebe67c20b6942a2aa983343e9df4d62ef4b",
+    "repoId": 1509531611,
+    "firstSeen": "2026-12-29T17:42:37.257Z"
   },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
