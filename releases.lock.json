@@ -20075,6 +20075,12 @@
     "repoId": 1515292228,
     "firstSeen": "2026-12-29T03:25:20.394Z"
   },
+  "lezmox.status-bar-patcher@1.2.0": {
+    "commit": "15042e0e68772269198d2f5a1ecf94ff8bb4d2db",
+    "contentHash": "80fcb5412cca7f68ba4efb56fcb7d138c0478caff6b31aec8d5c1f538f360b04",
+    "repoId": 1515292228,
+    "firstSeen": "2026-12-29T04:27:17.140Z"
+  },
   "li363920783.nuoda-todo@0.1.0": {
     "commit": "706b2bad778c02acef3c2aa9613d1ff0f9ff8fa4",
     "contentHash": "6b108a13ee9713a491ebc2bf724001bcc973c323324d540c0478f9b703b92e3b",
@@ -22882,6 +22888,12 @@
     "contentHash": "6d31b1982407c57a802ab3003419e8ffa025c7e2b84bd4fec33c8367e7a363cd",
     "repoId": 1486323744,
     "firstSeen": "2026-12-29T02:08:41.065Z"
+  },
+  "matrix7095.owlgate@5.4.13": {
+    "commit": "94aae0a3800ff893e41309a76e5a217c987c02d0",
+    "contentHash": "7a99bec12ab6b9d2996dec4d6c522db0c7be9fe412fe6a1abe5239050668063b",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-29T04:27:17.140Z"
   },
   "matrix7095.owlgate@5.4.2": {
     "commit": "2f4e0b12a219ac007cadcdbaeeec1a33d6a62d07",
@@ -37960,6 +37972,12 @@
     "contentHash": "46eb7cc0e68496f5b0b39b508135ce20da75a0a4953eec805d29ac47638d4900",
     "repoId": 1475175914,
     "firstSeen": "2026-11-28T12:42:25.891Z"
+  },
+  "x-taqu.japanese@0.2.20": {
+    "commit": "35c35b25f717d8d8d153ed55707936927f7e985d",
+    "contentHash": "e663cbe11bbc7d3c1ffa3fd610fb39d88b7c20633aa49814e093f55e347d4bc3",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-29T04:27:17.140Z"
   },
   "x-taqu.japanese@0.2.3": {
     "commit": "165dce12fadc6b53052c21a060b75a9ed4d76c8a",
