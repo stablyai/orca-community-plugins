@@ -3620,6 +3620,12 @@
     "repository": "GBShadow/orca-aura-theme",
     "firstSeen": "2026-12-08T18:07:52.022Z"
   },
+  "gch8295322.subscription-reset": {
+    "repoId": 1516512970,
+    "ownerId": 51358765,
+    "repository": "gch8295322/orca-subscription-reset",
+    "firstSeen": "2026-12-29T14:11:36.438Z"
+  },
   "gdelco.kanvas": {
     "repoId": 1505577568,
     "ownerId": 135312403,
@@ -3709,6 +3715,12 @@
     "ownerId": 19635922,
     "repository": "giangnth/orca-git-graph",
     "firstSeen": "2026-12-09T04:46:30.401Z"
+  },
+  "gilbertzzzzz.summary-card": {
+    "repoId": 1513312871,
+    "ownerId": 94068866,
+    "repository": "GilbertzzzZZ/orca-summary-card",
+    "firstSeen": "2026-12-29T14:11:36.438Z"
   },
   "gino8080.git-overview": {
     "repoId": 1445790640,
@@ -4261,6 +4273,12 @@
     "ownerId": 103477760,
     "repository": "HoangNguyen0403/orca-omp-quota",
     "firstSeen": "2026-12-17T12:18:36.014Z"
+  },
+  "hon-lu.chatgpt-codex-inspired": {
+    "repoId": 1516690083,
+    "ownerId": 76730567,
+    "repository": "Hon-Lu/orca-chatgpt-codex-inspired",
+    "firstSeen": "2026-12-29T14:11:36.438Z"
   },
   "hongsw.elixir": {
     "repoId": 1485980916,
@@ -5445,10 +5463,13 @@
     "firstSeen": "2026-12-01T10:23:17.133Z"
   },
   "kelvicthrust.agent-productivity-hq": {
-    "repoId": 1508429107,
+    "repoId": 1465006344,
     "ownerId": 1530102,
-    "repository": "kelvicthrust/orca-agent-hq",
-    "firstSeen": "2026-12-29T10:12:43.603Z"
+    "repository": "kelvicthrust/agent-productivity-hq",
+    "firstSeen": "2026-12-29T10:12:43.603Z",
+    "previousRepoIds": [
+      1508429107
+    ]
   },
   "ken18675953458-boop.glm-balance": {
     "repoId": 1489750039,
@@ -7231,6 +7252,12 @@
     "ownerId": 216087579,
     "repository": "onderaktas54/agent-handoff",
     "firstSeen": "2026-12-07T13:42:53.500Z"
+  },
+  "onecli.onecli": {
+    "repoId": 1237567156,
+    "ownerId": 263660444,
+    "repository": "onecli/onecli-plugin",
+    "firstSeen": "2026-12-29T14:11:36.438Z"
   },
   "openais666-sys.kimi-api-balance": {
     "repoId": 1515974382,
