@@ -5681,6 +5681,12 @@
     "repoId": 1505571680,
     "firstSeen": "2026-12-29T22:42:31.492Z"
   },
+  "braposo.boatyard@0.31.0": {
+    "commit": "03a18d1baffbd05ed9febe310b590126e245fbc5",
+    "contentHash": "01149a85e9f6464e2adbcd4a7031a1136d15d4f1328af7b88c47f9c89514d788",
+    "repoId": 1505571680,
+    "firstSeen": "2026-12-30T08:43:08.083Z"
+  },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
     "contentHash": "8d4b924c2f290b17bd58455167f7665348b1aeeac8186dd241c7fd86b6b03d8b",
@@ -6892,6 +6898,12 @@
     "contentHash": "48d425e3f9e23a8d211ed17202f6034a2b8b682975d3984ed59e5a5e58116bd0",
     "repoId": 1515780906,
     "firstSeen": "2026-12-30T06:46:44.302Z"
+  },
+  "chaindead.omp-orca@0.0.6": {
+    "commit": "54120a57052b328b5dcbf331d577fdb93b755b1e",
+    "contentHash": "38d890f1db648e4a527c00cce46d2cd8d252c155d824b2e1187219d656d9ab76",
+    "repoId": 1515780906,
+    "firstSeen": "2026-12-30T08:43:08.083Z"
   },
   "chandraliuswanto.subagent-graph@0.4.1": {
     "commit": "c7a535b4b73abe2aa93b06b2ee59fce8eb44aed6",
@@ -16715,6 +16727,12 @@
     "repoId": 1507278416,
     "firstSeen": "2026-12-28T03:43:38.617Z"
   },
+  "iamroma.running-thread-board@0.5.8": {
+    "commit": "86cb9a533846c89951a1bdaf7894916f9537bc51",
+    "contentHash": "e17581708de9a6940328492a5d7d3d0a513a0bc5ffbbc398a0433278b746fed7",
+    "repoId": 1507278416,
+    "firstSeen": "2026-12-30T08:43:08.083Z"
+  },
   "ianluo.orange-robot@0.2.0": {
     "commit": "9d56ca2615763a15e22ff55c52f7987c7fa8d1fb",
     "contentHash": "32af7f33442781e9be8071848707add12bd93a0cd2205f83992e1bba50bd0e79",
@@ -24442,6 +24460,12 @@
     "contentHash": "b43faf914d2b4678777dc64a68500ab34a0dc845530efc2a189e771e79aedba8",
     "repoId": 1486323744,
     "firstSeen": "2026-12-30T07:10:53.857Z"
+  },
+  "matrix7095.owlgate@6.0.13": {
+    "commit": "b1d13dfe9e3c72b34ced98fd369941dd1c048764",
+    "contentHash": "b0a8d47d558ab15332b7453ec89107e45013b823a28f59089f3f2a45430a58d9",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-30T08:43:08.083Z"
   },
   "matrix7095.owlgate@6.0.2": {
     "commit": "4ad83ea784e7c71054d5fa68483a1aa6732b795e",
@@ -34991,6 +35015,12 @@
     "repoId": 1517559654,
     "firstSeen": "2026-12-30T08:09:40.757Z"
   },
+  "sljdxde.context-view-insight@0.3.8": {
+    "commit": "45b53885cb88de6fc40c431fb4648f1710ef2fb5",
+    "contentHash": "502b756e57d9b3670a8c12cb4c4bb46fe2318c12f4d55f5eeedc61df25344d2f",
+    "repoId": 1517559654,
+    "firstSeen": "2026-12-30T08:43:08.083Z"
+  },
   "sljdxde.dsh-context@0.1.0": {
     "commit": "85c3e367fd7e93a0da7f128af6b0ddea7aae9d7f",
     "contentHash": "e3f41a636a376db379cdfe739f0170b44278c52ddba28608d41cf10022e7e395",
@@ -39772,6 +39802,12 @@
     "contentHash": "5d4e6a6c2a38e2913dbc796fab6a6ed686b1e58d0b8c48a6babb5cc063253302",
     "repoId": 1517466156,
     "firstSeen": "2026-12-30T02:42:17.283Z"
+  },
+  "wirexbytes.kilo-sessions@1.1.0": {
+    "commit": "a9a9a32dbe2dcb3d10cfcd9491511da0529964fd",
+    "contentHash": "a120b34e247c6c34e2ce179a41a35c6b3610109ced2ffb1344ea2fc949189f2e",
+    "repoId": 1517466156,
+    "firstSeen": "2026-12-30T08:43:08.083Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
