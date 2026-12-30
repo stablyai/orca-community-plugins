@@ -1415,6 +1415,12 @@
     "repoId": 1512960818,
     "firstSeen": "2026-12-26T20:42:35.431Z"
   },
+  "agentsqlx.sqlx-mcp@0.1.1": {
+    "commit": "d5bfec44c754fe834f31c00c35f4755b7ed57386",
+    "contentHash": "5f7e31e232566f58ea179597901a0cf4db10a6ac7f89d138aa6f6ddd80ae5107",
+    "repoId": 1518114941,
+    "firstSeen": "2026-12-30T13:18:00.025Z"
+  },
   "agimaulana.acp-bridge@0.2.1": {
     "commit": "1d64eef8bbc98499231aed09db618867a7f6b7b3",
     "contentHash": "1d2798b84a94014cb977428900acaa833813e8debd19e16dd6aefd4ca5329e40",
@@ -40511,6 +40517,12 @@
     "repoId": 1515292105,
     "firstSeen": "2026-12-29T14:11:36.438Z"
   },
+  "worgenzhang.mindtree@0.1.6": {
+    "commit": "52271bd3ad2394cf4ae19fc69542357b0086e4d8",
+    "contentHash": "587cfc646f88a4822370db827af3cd41dd8f7b94081c5dfa8a5b83b2babedda5",
+    "repoId": 1515292105,
+    "firstSeen": "2026-12-30T13:18:00.025Z"
+  },
   "woshiniudun6084-jpg.token-lens@0.1.0": {
     "commit": "282871789c9a1a46a0ef3770548f368093b5c5ae",
     "contentHash": "5be2984598d85287e1a990d7a560c25d2e6279a3972c9f111f1acffe75ba06b1",
@@ -42160,6 +42172,12 @@
     "contentHash": "db8fdea9aeb786d2d3e488d7034ca25f57468800f3e51c219dcbb0fe65b0de11",
     "repoId": 1432367082,
     "firstSeen": "2026-12-30T10:19:51.192Z"
+  },
+  "yeleup.agent-queue@0.3.22": {
+    "commit": "aa885d032a538bb6f375b87a3ffee882f7bf8d70",
+    "contentHash": "5380a939aeb89aabf2ab23888c3392844167d6193b9265729e59f791a7ac7a99",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-30T13:18:00.025Z"
   },
   "yeleup.agent-queue@0.3.3": {
     "commit": "d38e1586fcc93b5830efbe5ef4acc6fbe574a56d",
