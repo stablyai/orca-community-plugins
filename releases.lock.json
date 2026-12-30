@@ -8285,6 +8285,12 @@
     "repoId": 1513533908,
     "firstSeen": "2026-12-27T15:42:47.471Z"
   },
+  "cnxlx318.agent-canvas@0.1.70": {
+    "commit": "243a5d813a52c9189cf3aa59580b370e223caf04",
+    "contentHash": "7a742b85ceaf2b442ea2633cab2d5511717443038e6f4448c4e68ba7ce572c54",
+    "repoId": 1513533908,
+    "firstSeen": "2026-12-30T05:18:30.796Z"
+  },
   "cnxlx318.agent-canvas@0.1.8": {
     "commit": "cf7790a8b7eedeeece236273bed2884b0ec1e6a1",
     "contentHash": "24715f3a14438637b48c8df77a7d21370763ae33e8740c0ee2d5c30d5a342a4e",
@@ -18473,6 +18479,12 @@
     "repoId": 1500070900,
     "firstSeen": "2026-12-22T05:08:32.548Z"
   },
+  "jecyxyf.colab-plugin@0.0.7": {
+    "commit": "eda9eac7421e6abb522e19b9c643f6a1be20c189",
+    "contentHash": "b5fe7d575c526ac66d07b8dc011263624b463385bcd3358851ffa986fe65f919",
+    "repoId": 1500070900,
+    "firstSeen": "2026-12-30T05:18:30.796Z"
+  },
   "jecyxyf.tps-plugin@1.6.10": {
     "commit": "05b99071cd99306da63fdd1f0f41ee8cfb461624",
     "contentHash": "db7663793d0a9fb3d80e0994d86bbedf763df87a50ee9945241cb1843d361526",
@@ -27802,6 +27814,12 @@
     "contentHash": "1c806e22d0f675e0c9fade386189ec2fabbee01359d2051cb3579c2c7d94b7a8",
     "repoId": 1514723514,
     "firstSeen": "2026-12-28T06:56:20.560Z"
+  },
+  "netsailer.bot-inbox@0.1.1": {
+    "commit": "132e11b3885697e4595f669fb6eec5afce4805df",
+    "contentHash": "79b2ddf124ebf2ae2d61d94df8ee54d8e7d5be6b1eaab8f63e883777216e3e6f",
+    "repoId": 1514723514,
+    "firstSeen": "2026-12-30T05:18:30.796Z"
   },
   "neuraltrust.trustguard@0.1.0": {
     "commit": "77097e6629f48f835900db04f2b7f908b36c1113",
