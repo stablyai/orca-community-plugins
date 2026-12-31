@@ -1493,11 +1493,23 @@
     "repoId": 1519146594,
     "firstSeen": "2026-12-31T09:42:17.328Z"
   },
+  "agenticim.agent-mail-plugin@1.0.1": {
+    "commit": "0e31a5438c54a508460efd0e2dba85630a0b8eab",
+    "contentHash": "d9359e0d79347242ece9167865f0250883f9701c23b57ab7119a89159166d51e",
+    "repoId": 1519146594,
+    "firstSeen": "2026-12-31T11:30:42.212Z"
+  },
   "agenticim.agents-im@1.0.0": {
     "commit": "030b5df9195943b86cf5adecb8394643c1fedf87",
     "contentHash": "c31f36945594dbf58c5974f6ca3d044bb8a6746dac82977af1a03cefb3430f18",
     "repoId": 1519146521,
     "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
+  "agenticim.agents-im@1.0.1": {
+    "commit": "fecaedaada457766e2f19fa3156ce88f4fd5e89b",
+    "contentHash": "094fbf233d292fc841db6894a37e65ffe452f9100bdd40dd2693c2a85ac071b7",
+    "repoId": 1519146521,
+    "firstSeen": "2026-12-31T11:30:42.212Z"
   },
   "agenticworkflowprotocol.awp@0.1.0": {
     "commit": "9dd6f26b603639b4540481b65338de9b2bb2a37d",
@@ -10421,6 +10433,12 @@
     "repoId": 1443894440,
     "firstSeen": "2026-12-25T09:42:48.937Z"
   },
+  "dddd56656.bot-orchestrator@0.1.0": {
+    "commit": "16ab0a7ecb418c9fb2fb60791c183c77eea8a656",
+    "contentHash": "b1a47fedc19c0ac3213f4ec48e7eed5f5f7a75bfa46f5b83ffda4d328915493b",
+    "repoId": 1519385217,
+    "firstSeen": "2026-12-31T11:30:42.212Z"
+  },
   "ddki.mise@1.5.0": {
     "commit": "c7c6eb0f995bddb5ba928459b6c784502e194e49",
     "contentHash": "393b14a138c812bc1be2efb3d9424f42c0aaf9451583c18f811e6e0b06e58645",
@@ -17518,6 +17536,12 @@
     "contentHash": "5f6ec520a7e13a376cea75c55a0a7a064270ec154cfb715fa4542840c4797d8e",
     "repoId": 1519275305,
     "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
+  "hydn-rgb.toyota-retrospective@0.1.1": {
+    "commit": "896adda1ac0cc1e4b7a30cf47fba9d9b525411dc",
+    "contentHash": "22fdf6f70e8787cd78c2633570dcb3a6f0124a54ee7c21f3eb26d75b5c8cb035",
+    "repoId": 1519275305,
+    "firstSeen": "2026-12-31T11:30:42.212Z"
   },
   "hydrangeas.codespaces@1.0.0": {
     "commit": "dcf76d7a616a0065aa1c754012fadff250f79106",
@@ -32963,6 +32987,12 @@
     "repoId": 1519284936,
     "firstSeen": "2026-12-31T11:11:12.510Z"
   },
+  "probakcha.governor@2.1.0": {
+    "commit": "2a41076629a98a29976f306fb429ef40a925a35d",
+    "contentHash": "dafb51107796a59ff8aad9509261e5e84ac5f1585be14087616326c9e0e141f0",
+    "repoId": 1519284936,
+    "firstSeen": "2026-12-31T11:30:42.212Z"
+  },
   "psaren.magpie-monitor@0.1.0": {
     "commit": "6e3de29c0a9bb6c65d44554e45abd2182f6c6a69",
     "contentHash": "1b35e5d95217fcfc586f6f7e21f16dc47abed37cdd0c5d54e0afaca9e8a50138",
@@ -44860,6 +44890,12 @@
     "contentHash": "f34f7b85916a00ed6a7004d3e71cd7fed5f9b46ecd5843d639c54b118ee9934f",
     "repoId": 1519365843,
     "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
+  "zaharenok.focus-sidebar@0.4.0": {
+    "commit": "f8e79fb56db06ffde5baa6df8ee1a7b75adf88a5",
+    "contentHash": "9febf2f66267eaf78fce82825f95863ab5ca6cdee2587a2be962737084ce864e",
+    "repoId": 1519365843,
+    "firstSeen": "2026-12-31T11:30:42.212Z"
   },
   "zaneway.war-room@0.1.1": {
     "commit": "a64c4443c3dbec6d98a880675929ccfabc9542e2",
