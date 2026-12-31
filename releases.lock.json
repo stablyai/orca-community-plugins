@@ -6323,6 +6323,12 @@
     "repoId": 1516139172,
     "firstSeen": "2026-12-29T08:43:35.007Z"
   },
+  "bryanyue.gemini-bridge@0.2.0": {
+    "commit": "9886c06370b23149ebf4432fe6bba72d181230b9",
+    "contentHash": "a9b3b2c8673f4591e73971d1c47b191331d96e0a495b2b974c2cac745f026856",
+    "repoId": 1516139172,
+    "firstSeen": "2026-12-31T17:09:32.308Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -9034,6 +9040,12 @@
     "contentHash": "f505294c10279914daeead16090e2e8e0871249022045c12b93bd22c8ea8eb37",
     "repoId": 1518251970,
     "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
+  "cnzgray.agent-swarm@0.7.0": {
+    "commit": "7cafb8730aa1c911b42451c9f796a92c80aaceb6",
+    "contentHash": "207f1888838c02252d13ce11902211b67b5874cfa89e8ff7b993d9b8c9945440",
+    "repoId": 1518251970,
+    "firstSeen": "2026-12-31T17:09:32.308Z"
   },
   "cnzgray.mattpocock-workflow@0.1.0": {
     "commit": "7728d10cd1c9d5ebdf746c11ac4a8a979324752f",
@@ -19288,6 +19300,12 @@
     "contentHash": "bb7e1decc78132919b46f8145db2286ad3f93669d3634dc29143d998c090491e",
     "repoId": 1498241137,
     "firstSeen": "2026-12-31T15:10:26.502Z"
+  },
+  "itamar-avitan.lumen-tex@1.4.1": {
+    "commit": "9691ac2f2707736347256acf3b00d9260ee14cbb",
+    "contentHash": "3ee961692bc467c1b7a8bc63c22e38a2b5cf23b6ccc05b48e717494ede84036a",
+    "repoId": 1498241137,
+    "firstSeen": "2026-12-31T17:09:32.308Z"
   },
   "iteradahq.iterada@0.1.0": {
     "commit": "c5226f39ee1f148435650e8b37c5be8ee22497d0",
@@ -33316,6 +33334,12 @@
     "contentHash": "3aa7c720879850f14c97abf2a854688b9157e8b667852a54010e91eeca90b851",
     "repoId": 1519284936,
     "firstSeen": "2026-12-31T16:42:37.543Z"
+  },
+  "probakcha.governor@6.1.0": {
+    "commit": "4248f9b0f29625cafc1f0fc5e0d310c02a41b405",
+    "contentHash": "c37e3a1f84fd6c447fe0d01955b1429679fbbc84f125c7a08ef10be3a40681f8",
+    "repoId": 1519284936,
+    "firstSeen": "2026-12-31T17:09:32.308Z"
   },
   "psaren.magpie-monitor@0.1.0": {
     "commit": "6e3de29c0a9bb6c65d44554e45abd2182f6c6a69",
