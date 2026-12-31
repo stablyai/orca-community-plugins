@@ -5291,6 +5291,12 @@
     "repoId": 1518109159,
     "firstSeen": "2026-12-30T15:16:25.513Z"
   },
+  "bing-max.multi-mail-inbox@1.0.0": {
+    "commit": "1674eeef62098be4503582c80b5a650e9c181d03",
+    "contentHash": "c512dbda38792480f0d627279feb8b8bc4e48faecbb33eb3ca595bcd6701dce7",
+    "repoId": 1518935792,
+    "firstSeen": "2026-12-31T03:18:18.924Z"
+  },
   "bjarneo.omarchy-theme@1.0.0": {
     "commit": "336defb2bee250337c1152544e4b4e2c8d520284",
     "contentHash": "83555f72a308d8b470714595267c7f62fe52a0ba0c673a368cb3b624f2fed560",
@@ -10121,6 +10127,12 @@
     "repoId": 1481592679,
     "firstSeen": "2026-12-26T05:42:32.951Z"
   },
+  "dayinji.claude-balancer@1.3.31": {
+    "commit": "353a5af57127e1e57aa4d10304473ea379dd04c7",
+    "contentHash": "0d51dde9635fecf849189aacd80e7e75cde08f5700e83ff881a6db465a1adf4b",
+    "repoId": 1481592679,
+    "firstSeen": "2026-12-31T03:18:18.924Z"
+  },
   "dbraum.tapd-sidebar@0.2.0": {
     "commit": "9da5f47e48098205594d382d6d0e4d21d7a93c75",
     "contentHash": "571c464da2790229aaa03d4ca6d9a9252b9ce4648d677df9bdaef3d9afcbc1ec",
@@ -13924,6 +13936,12 @@
     "contentHash": "4c2cd3e161436f23f86b3b63608fc61e93557aeb545f9fbd4c2de7f5a80cc45f",
     "repoId": 1501704041,
     "firstSeen": "2026-12-28T02:21:19.666Z"
+  },
+  "fhat-dev.latex-workshop@0.2.9": {
+    "commit": "e3517fe1055edfb7a439c7408f37362e4e024959",
+    "contentHash": "c8294efe3f8c53fbdafbb0967d2c933a4efacb925fa637c2cd4c64c3227872b6",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-31T03:18:18.924Z"
   },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
@@ -29680,6 +29698,12 @@
     "contentHash": "698dac703940f1a8553c83b7de0c6a55f889c276c2463b43b6cd99e64cfc2174",
     "repoId": 1498836328,
     "firstSeen": "2026-12-31T02:08:27.271Z"
+  },
+  "nothingtosayyy.deliverables-radar@0.1.59": {
+    "commit": "b534f0c2aa8f241ccf4a72c37cbc2f9312ef234f",
+    "contentHash": "3b295605d3be07b3532a7bf60e50ecc7b1e859d2fb5ad1a5de1b98c12176b627",
+    "repoId": 1498836328,
+    "firstSeen": "2026-12-31T03:18:18.924Z"
   },
   "notice-cx.ntasks@0.1.0": {
     "commit": "755372d8ceba10ffefab98093f29c738fba04e13",
