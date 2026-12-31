@@ -6947,6 +6947,12 @@
     "repoId": 1331536694,
     "firstSeen": "2026-12-27T19:42:40.603Z"
   },
+  "ccoalm.ccl-skills@0.30.2": {
+    "commit": "fbbd10e8841c31b74e569b17579963ae21b54d7b",
+    "contentHash": "f0d765cacbbbfac3afb71b2dfa0c4d0e644510d348672e63ca8e94270d70ff8a",
+    "repoId": 1331536694,
+    "firstSeen": "2026-12-31T13:16:06.901Z"
+  },
   "ccyet.grok-bot-direct@0.6.1": {
     "commit": "e143da5b011a1bcc71222501cb33257d3faf6916",
     "contentHash": "fb325bf692c7d51bb7cd320bd66e8a0e395cba41ef1342c8ac20e9c5172acd26",
@@ -28799,6 +28805,12 @@
     "repoId": 1470828399,
     "firstSeen": "2026-12-05T11:42:52.645Z"
   },
+  "msnelling.mergify@0.1.0": {
+    "commit": "1d5879525c8ebd839af238605dabebdc61e89e2e",
+    "contentHash": "62f17cce4b254b2cbb0185e809d127f71c32be3e01587e04650874cd0aec4647",
+    "repoId": 1518068173,
+    "firstSeen": "2026-12-31T13:16:06.901Z"
+  },
   "mswdev.fleet-monitor@1.0.0": {
     "commit": "8ea260994bff483213ecbae62a4b5febfc0ae48d",
     "contentHash": "5e7f88ae223c6a7a21984e403ed49ae9259566f038752ce2fdb17c5e010f7943",
@@ -28858,6 +28870,12 @@
     "contentHash": "14965568baf35c9ec19fb7d1eca0cae45fb61c75ff9aba6105fae0199043476e",
     "repoId": 1454660025,
     "firstSeen": "2026-12-10T01:08:23.811Z"
+  },
+  "mswdev.fleet-monitor@1.7.0": {
+    "commit": "97a51b1cd5a264eb70d4160234a7f68e91f0cc36",
+    "contentHash": "fa4df35e11bb02d34dfeb83cc2734b138d9ab3fdfb6953522a0ebba3e899e8e9",
+    "repoId": 1454660025,
+    "firstSeen": "2026-12-31T13:16:06.901Z"
   },
   "mtsakharov.piu@0.3.0": {
     "commit": "782fee4d0973c20f449c6fcffac9a78ea0c460e3",
@@ -44056,6 +44074,12 @@
     "contentHash": "5ecb9cb1dc5d86e02c5b38b0f87dd71526dd631899282b3aadf0626b110d4a3f",
     "repoId": 1432367082,
     "firstSeen": "2026-12-31T10:15:27.522Z"
+  },
+  "yeleup.agent-queue@0.3.24": {
+    "commit": "9f4ae6155e09e347f356eb1d7fb5aa4c9e24beff",
+    "contentHash": "b87404089cb1ee2c0132d647f16e44b660be4b6c84774584e85b86cc6a57205e",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-31T13:16:06.901Z"
   },
   "yeleup.agent-queue@0.3.3": {
     "commit": "d38e1586fcc93b5830efbe5ef4acc6fbe574a56d",
