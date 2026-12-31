@@ -1487,6 +1487,18 @@
     "repoId": 1484884909,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "agenticim.agent-mail-plugin@1.0.0": {
+    "commit": "4fb84506b7a828821fa35e6ddecd461645a97cb1",
+    "contentHash": "eaa25a0dd77a2cc8f1147fa62280380cfdf71db8a0b613afc06f68101ee954b7",
+    "repoId": 1519146594,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
+  "agenticim.agents-im@1.0.0": {
+    "commit": "030b5df9195943b86cf5adecb8394643c1fedf87",
+    "contentHash": "c31f36945594dbf58c5974f6ca3d044bb8a6746dac82977af1a03cefb3430f18",
+    "repoId": 1519146521,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
   "agenticworkflowprotocol.awp@0.1.0": {
     "commit": "9dd6f26b603639b4540481b65338de9b2bb2a37d",
     "contentHash": "e08d4f06b5597fd1b06b5adc5667bad333ea185643355aa24a3bb8777278d19b",
@@ -10271,6 +10283,12 @@
     "repoId": 1481592679,
     "firstSeen": "2026-12-31T03:18:18.924Z"
   },
+  "dayinji.claude-balancer@1.3.32": {
+    "commit": "aae4db069405a06cd49e2bb7e19922f7bdd891af",
+    "contentHash": "e87c4ffe28d5111eb60274581a99c66e5aae4c671ed03193223e55bc563bfffb",
+    "repoId": 1481592679,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
   "dbraum.tapd-sidebar@0.2.0": {
     "commit": "9da5f47e48098205594d382d6d0e4d21d7a93c75",
     "contentHash": "571c464da2790229aaa03d4ca6d9a9252b9ce4648d677df9bdaef3d9afcbc1ec",
@@ -16631,6 +16649,12 @@
     "repoId": 1450798059,
     "firstSeen": "2026-12-29T03:25:20.394Z"
   },
+  "hadisd.markdown-colorize@2.0.0": {
+    "commit": "2dbef4399f105b8e8f1c6dc6904fb2fc087919a1",
+    "contentHash": "d5e69a69536fc7d7d2b57ff8a090475a28a5a132f3c7568abf644dbaf2b7efe7",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
     "contentHash": "0d5788a8b5a69889373e0234385e8d0f18d19ade776b1a72d4edf7a0b75adf56",
@@ -17422,6 +17446,12 @@
     "contentHash": "77be36c896bd2423855fd03628546eecba8f47739e84da91c85a64a35ab9b8da",
     "repoId": 1490255841,
     "firstSeen": "2026-12-15T18:47:57.607Z"
+  },
+  "hydn-rgb.toyota-retrospective@0.1.0": {
+    "commit": "ddd6246f134573376ee37177e789527efe7738b4",
+    "contentHash": "5f6ec520a7e13a376cea75c55a0a7a064270ec154cfb715fa4542840c4797d8e",
+    "repoId": 1519275305,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
   },
   "hydrangeas.codespaces@1.0.0": {
     "commit": "dcf76d7a616a0065aa1c754012fadff250f79106",
@@ -23506,6 +23536,12 @@
     "contentHash": "90c1e382da07d7520a0ca3959595b6b80b21aaf1249380087808314a0ba6b606",
     "repoId": 1486744954,
     "firstSeen": "2026-12-07T09:43:28.013Z"
+  },
+  "liuxin-2016.bilingual-translate@0.2.0": {
+    "commit": "ad4c7a922fddbf9ea211a3cfcf660fad041013db",
+    "contentHash": "912bdb7886c597a480f2804959ebb83b0d3022418796756a3dac9060a52354b3",
+    "repoId": 1519278256,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
   },
   "liuxin-2016.coin-watch@0.1.0": {
     "commit": "8885c70b5423d2dadc0c0b8e724c3a9c9be0df75",
@@ -41471,6 +41507,12 @@
     "repoId": 1500074142,
     "firstSeen": "2026-12-31T05:11:14.116Z"
   },
+  "wilsonliu123.bot-fleet@0.13.2": {
+    "commit": "5174c43ab36b4a10381b1b267c6257dadf7fc4c4",
+    "contentHash": "1434c3d065f62541de27b52910a3b295d359806e324bf967b8adc854187c2abe",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
+  },
   "wilsonliu123.bot-fleet@0.2.1": {
     "commit": "df0c82068cd0d9c4c3f1f8e257329bb59f4f6fd3",
     "contentHash": "7dac3907ea54ea80f324fb2e0680f74b9fa1a633da49fc9f8fd4f006115b540a",
@@ -41812,6 +41854,12 @@
     "contentHash": "a120b34e247c6c34e2ce179a41a35c6b3610109ced2ffb1344ea2fc949189f2e",
     "repoId": 1517466156,
     "firstSeen": "2026-12-30T08:43:08.083Z"
+  },
+  "witzwp.cubesandbox@0.2.1": {
+    "commit": "1ad5dab74fcb940f117a8736bce846a303ffb859",
+    "contentHash": "9443420b55d05b854e470a4f04dadbee9d8d245c8d313d58eb5c64d9ec3651f9",
+    "repoId": 1519122726,
+    "firstSeen": "2026-12-31T09:42:17.328Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
