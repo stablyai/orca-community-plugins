@@ -5351,6 +5351,12 @@
     "repoId": 1499592408,
     "firstSeen": "2026-12-31T08:10:24.375Z"
   },
+  "bertrank.stryl-bot@0.6.7": {
+    "commit": "3ccdb4ff7059a0bb542790db9f7bb228a35159a4",
+    "contentHash": "3b09f5a2baa7be8e6d59c2d5150b99eebb09f539e1c86257e273e17f86804d30",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
+  },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
     "contentHash": "ee1ee29f34ac8401e9d4fd470cd5114e539d1d497a99cbabe1ba1b55c16610ee",
@@ -6076,6 +6082,12 @@
     "contentHash": "09b9e3b1c80086c2c5547cb0e6ae48a0819119177fa9a63073ef6634f62c494a",
     "repoId": 1505571680,
     "firstSeen": "2026-12-31T03:08:23.008Z"
+  },
+  "braposo.boatyard@0.36.0": {
+    "commit": "f98c9c1ca878f49eb4f7d111c649d744b8c59772",
+    "contentHash": "bc2baa68286fce193e864ace82f2e144c5d00c0b5e71d2666bed5f27a40e7bed",
+    "repoId": 1505571680,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
   },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
@@ -9977,6 +9989,12 @@
     "repoId": 1511297727,
     "firstSeen": "2026-12-31T12:10:25.371Z"
   },
+  "cy-9497.podweft@0.3.3": {
+    "commit": "5a96c9aa27db1e31aa4b443c0ae51ae39e820e93",
+    "contentHash": "e086acf7c4488af29944d1c58ecfd942664e08759742b3b1071d96021d607c0d",
+    "repoId": 1511297727,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
+  },
   "cynosure159.tab-auto-rename@0.1.0": {
     "commit": "fd660ec34a420eff7e0fd667cf1f9bd7b63e4186",
     "contentHash": "9858218a0aaf84a9f85d2e5a2913fe864088974b2fe39fc5e345094523a40c37",
@@ -10090,6 +10108,12 @@
     "contentHash": "a9db48000652624e8f5e4f3aa79bd47a316382a7cd7b9f074a028211c0726703",
     "repoId": 1500897629,
     "firstSeen": "2026-12-23T10:09:31.960Z"
+  },
+  "danceiny.harness@0.2.22": {
+    "commit": "94c0c40e26c6a0cbe475e71f554a76a407ec7e0f",
+    "contentHash": "99b5903789f48a1b72076bf1b3edcc6171b3623e0887c8f5de74ff851c29f898",
+    "repoId": 1500897629,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
   },
   "danceiny.harness@0.2.3": {
     "commit": "f4f1d05a56b3c59f2fe9498dcfb6a76388a178d6",
@@ -22925,6 +22949,12 @@
     "repoId": 1515292228,
     "firstSeen": "2026-12-31T00:11:15.866Z"
   },
+  "lezmox.status-bar-patcher@1.2.3": {
+    "commit": "84b01f4ce14aea525a8f089525d518f9a1367cc1",
+    "contentHash": "07e9383fc484e269099d6628d1d909516c1f4bb9682e2b1a2f48c5b1201b343f",
+    "repoId": 1515292228,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
+  },
   "lgz987031.cosmic-horizon-theme@1.1.0": {
     "commit": "4da7e1a062351f2d11436cd52c3fc628eeb956ac",
     "contentHash": "39aab049ab1108433d9158e0409b91d7f3a34337041d81584383e25891225c45",
@@ -25252,6 +25282,12 @@
     "contentHash": "18cf5af1bdddf37d54363428500e3c71f3c52d5cb2b6641d16ebc5d0374a18b4",
     "repoId": 1481249600,
     "firstSeen": "2026-12-27T00:35:29.167Z"
+  },
+  "markup-carve.carve-preview@0.2.3": {
+    "commit": "c617db4de4da36d56d8af1d4cb050cd9c38dab1b",
+    "contentHash": "aaa8fdb3d9e95410c600000bf09c5106e4a39a7d48a43abe85255e7b88f7a177",
+    "repoId": 1481249600,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
   },
   "mars-crater.jsonnet-syntax@0.1.0": {
     "commit": "7a65d0697fc9b3154b5e74baa2f5e21dc824003e",
@@ -35890,6 +35926,12 @@
     "contentHash": "7b42ddd06fe77c9229b4a8a250036bb4defceda116871b4d9f7083d3274cc153",
     "repoId": 1501468882,
     "firstSeen": "2026-12-30T00:08:09.391Z"
+  },
+  "selenehyun.verdict@0.19.0": {
+    "commit": "9685e84e93bd30c2ca260c550d526328f27e4388",
+    "contentHash": "523baff45c2d91a80e5ae3fbfa9d1149d4977fecceb1be6dc0c6da9a1327bef0",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-31T14:10:36.523Z"
   },
   "selenehyun.verdict@0.4.2": {
     "commit": "ed9513ff84a00c5f3bd91d4708e250629255567a",
