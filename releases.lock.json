@@ -2429,6 +2429,12 @@
     "repoId": 1511637323,
     "firstSeen": "2026-12-31T01:43:15.171Z"
   },
+  "allen0039.agy-scout@0.1.34": {
+    "commit": "acbc89902a24e0ce7118d8c4261059a730c21697",
+    "contentHash": "a34cec2d530b108172ba0b1a48a8e4ff364b11c76c5253aa85f667c4b3f7239e",
+    "repoId": 1511637323,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
+  },
   "allen0039.agy-scout@0.1.4": {
     "commit": "9023c4749352923510923ca1a8d0abbc913ede70",
     "contentHash": "ce64b807884a230c90db17ec392f8d95b2be6a84e4d0f01edaa6ce3602cf3754",
@@ -8471,6 +8477,12 @@
     "repoId": 1517717126,
     "firstSeen": "2026-12-30T10:19:51.192Z"
   },
+  "claygao.bot-dock@0.2.1": {
+    "commit": "672980dd6e2cb7503381c73d67af58a03f964572",
+    "contentHash": "31d14958bf867f2b760cd7973d724268d8a632c5a345a38ac3be6edfbeb810a0",
+    "repoId": 1517717126,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
+  },
   "claygao.fleet-flow@0.1.0": {
     "commit": "79afe31c7eb0a0cb12a31ec232a19f09f7bb2a69",
     "contentHash": "2c49a99dbff7bc2f071f7de45d00210ac4158bbd63727b6f4ddfc1372180672d",
@@ -8752,6 +8764,12 @@
     "contentHash": "24715f3a14438637b48c8df77a7d21370763ae33e8740c0ee2d5c30d5a342a4e",
     "repoId": 1513533908,
     "firstSeen": "2026-12-27T18:09:06.471Z"
+  },
+  "cnxlx318.agent-canvas@0.1.80": {
+    "commit": "acc7c1961618b2dc2626bacb8f0b4804cd1dd745",
+    "contentHash": "75c7b2b145d962f8c0f6e5fd633962fa5dc13851041fcb2bdbc61d3d26cb1e0a",
+    "repoId": 1513533908,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
   },
   "cnxlx318.agent-canvas@0.1.9": {
     "commit": "efaa8079b33250deb75d0f296ba5eb93931d3e58",
@@ -17381,6 +17399,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-30T04:10:33.206Z"
   },
+  "hyunmoahn.agent-threads@0.1.1": {
+    "commit": "6dff37cf2eda7caebc9d5197ed83d7d621a7220e",
+    "contentHash": "aef8d822e9664535768f76ce1b4777a9434e5694161835842ab5f408249dcda6",
+    "repoId": 1518974721,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
+  },
   "i-ebraheem.node-debugger@0.3.4": {
     "commit": "0c36a40c3c52c7f7b81c5b52fee565191b6015cb",
     "contentHash": "7ee18a410f8b7ee31885d09ef5d3f07824c76c793823a3f84be3c11d3b68be61",
@@ -21275,6 +21299,12 @@
     "repoId": 1514457105,
     "firstSeen": "2026-12-31T01:43:15.171Z"
   },
+  "kojun233.bot-task-graph@1.2.1": {
+    "commit": "fa1caf3af19cd114efe71688c3cf0be717723c68",
+    "contentHash": "d24954d859f364c960817004a5687f2a1336303a95f47c5af20175d1487c3649",
+    "repoId": 1514457105,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
+  },
   "kolebayev.narrow-markdown@0.1.0": {
     "commit": "6060a677674a2491d818961745447073411607d8",
     "contentHash": "42176307b209ff525018068803bc6a55f2c71b8792ceb0b20cd770deb396b7fe",
@@ -23183,6 +23213,12 @@
     "repoId": 1486744954,
     "firstSeen": "2026-12-07T09:43:28.013Z"
   },
+  "liuxin-2016.coin-watch@0.1.0": {
+    "commit": "8885c70b5423d2dadc0c0b8e724c3a9c9be0df75",
+    "contentHash": "01916438d6311c62e03db2aca30b729ed953a350e5160debab597527b332c027",
+    "repoId": 1518959353,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
+  },
   "liuyewang.share-check@0.1.0": {
     "commit": "6269fbcaad15bae933ad6d0a6696b861d21ee826",
     "contentHash": "fc9c55b1240e35889636c45194860369c191c814104a3982e88317477c3f00a3",
@@ -23368,6 +23404,12 @@
     "contentHash": "226a1d48489b528c9b4701a5c4140bb3654498d89061af83245369527cbdb08a",
     "repoId": 1500361481,
     "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
+  "ljc1160.bot-board@0.2.1": {
+    "commit": "22c22df6f8d5e87f35cb520db1570bd9e4faffa9",
+    "contentHash": "0fe16b51e41cc2812956dc6103a944a8a860fa3cfee38a6b2b75b4f1d0790bc2",
+    "repoId": 1518961733,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
   },
   "ljq2731.token-rate-monitor@1.0.1": {
     "commit": "81bb6d2a76e860112c3584ebd49715b46127c5eb",
@@ -33575,6 +33617,12 @@
     "repoId": 1511428791,
     "firstSeen": "2026-12-30T13:11:44.995Z"
   },
+  "rivenle2.zhixu-order@1.4.50": {
+    "commit": "cda01de5175ad2833ffec9fd1806bcc6fb764ff2",
+    "contentHash": "d265f67933471cb0025975f481b3a7de23eeb77445fac8eff4b61569274dd0da",
+    "repoId": 1511428791,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
+  },
   "rizanw.steno@0.1.6": {
     "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
     "contentHash": "358dbd236c5ff115aafa2598045d1e1f8e437e94a52326694da973164f17fa08",
@@ -38032,6 +38080,12 @@
     "contentHash": "b765206ecb71580c66e4f2fe6a424736172469500831e1ad6dd11511da96dab8",
     "repoId": 1440728806,
     "firstSeen": "2026-11-26T03:19:31.944Z"
+  },
+  "thailoc-dev.ssh-sftp-client@0.1.0": {
+    "commit": "ad2e4053dc108a2a547a54ee46d43914991ed478",
+    "contentHash": "9ec3f63f7e0df2d65a0fb5c8e4beca0a4428ea96a2625245b0e5662a52c51ec2",
+    "repoId": 1518971597,
+    "firstSeen": "2026-12-31T04:18:32.191Z"
   },
   "thanhh2615.datanoa@1.0.3": {
     "commit": "33d39723c69096b2ceadcf779ac2488b7d560684",
