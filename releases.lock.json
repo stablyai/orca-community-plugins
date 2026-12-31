@@ -1769,6 +1769,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-30T15:49:18.151Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.328": {
+    "commit": "f374c38f9c557345a9c5c44a217029e459e67936",
+    "contentHash": "b28547e06ec3b059f0ba232594614ffc3439ccc3d38dff265e85ef656f2f4573",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-31T02:42:15.871Z"
+  },
   "aitimos.tuitui-bot@0.2.11": {
     "commit": "0af51ffaa4effcc42eab6d0697c6c9b5a5303db4",
     "contentHash": "2d4b3f232906ba4c4172a78e7039bd758bb72f630130a3bb4a6d84cde8cc6ba4",
@@ -8735,6 +8741,12 @@
     "repoId": 1518251970,
     "firstSeen": "2026-12-30T23:10:55.710Z"
   },
+  "cnzgray.agent-swarm@0.4.0": {
+    "commit": "b3d3387edc54291f2c6334b3a2dc90be22423a68",
+    "contentHash": "9c2659635566ed66082112b3385636a9422f60600db4d9465f05f69c8df0e70e",
+    "repoId": 1518251970,
+    "firstSeen": "2026-12-31T02:42:15.871Z"
+  },
   "cnzgray.mattpocock-workflow@0.1.0": {
     "commit": "7728d10cd1c9d5ebdf746c11ac4a8a979324752f",
     "contentHash": "b0c31578c9e65a59d3fecadd23aed8278073eb6b211a1e2022e474cdeec1e6c9",
@@ -14482,6 +14494,12 @@
     "contentHash": "0165004b604a05a78c5c8559301964034a5b0c199cf5186ffc132e0d0b586c21",
     "repoId": 1518114946,
     "firstSeen": "2026-12-30T13:43:03.391Z"
+  },
+  "fulixin.change-review@0.2.4": {
+    "commit": "4c45d80549e8f1a1afc1effee2c48f467f31757c",
+    "contentHash": "c17b85feb603c472d4a5b460d43bd2cb937de69c6b622ce3c9a9269e128db8b4",
+    "repoId": 1518114946,
+    "firstSeen": "2026-12-31T02:42:15.871Z"
   },
   "fullishment.agent-board@0.17.0": {
     "commit": "498a18bb477831dd86496d22a9674d2de4e437d8",
@@ -40102,6 +40120,12 @@
     "contentHash": "40482df260a5fe6bcc3d2306412b5e56bd64f83c418f10e54da84136b284e0c4",
     "repoId": 1506776388,
     "firstSeen": "2026-12-30T07:10:53.857Z"
+  },
+  "wangsiyuan0215.multi-repo-git@1.18.0": {
+    "commit": "28d55ce7d449e33d4bc850de987efe3ebbc1d18e",
+    "contentHash": "f9bfe23733c570f8f7eeec0c23ae9f99eeac9b2ac84632eeee7e8777abe71478",
+    "repoId": 1506776388,
+    "firstSeen": "2026-12-31T02:42:15.871Z"
   },
   "wangsiyuan0215.multi-repo-git@1.2.0": {
     "commit": "dceb57e40eb9ef25c0ae2dfc2803ae64c905d0d4",
