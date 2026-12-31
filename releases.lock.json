@@ -4913,6 +4913,12 @@
     "repoId": 1508115938,
     "firstSeen": "2026-12-31T06:47:32.798Z"
   },
+  "bbookki.git-lines@0.22.5": {
+    "commit": "a99b7d0ac8b418e9d440791fcd2a6af545914a8e",
+    "contentHash": "f4d3cbadec0654f186ce27144eac765ca43bcb600a6bfa521c71f28fa35228c6",
+    "repoId": 1508115938,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "bbookki.git-lines@0.9.0": {
     "commit": "a4a204de8a69cc36146abf8fd3870ce5b95a12ae",
     "contentHash": "9cd9035a8424b54392b10d5f083aa5b4f51b9708858fc3eac09ad9ee35d68aa9",
@@ -7229,6 +7235,12 @@
     "repoId": 1475822987,
     "firstSeen": "2026-12-28T03:19:54.644Z"
   },
+  "cfqlilei.git-graph-panel@0.12.0": {
+    "commit": "6bb44efb6804c560b0b9b1fe8a27a646cc392cda",
+    "contentHash": "59eba0cab5a408d98231de2fb00c11dcf93b92ebc461dc4b98ad94e174273b05",
+    "repoId": 1475822987,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "cfqlilei.git-graph-panel@0.7.0": {
     "commit": "f8b1fffc21af5ff11b170660a3e6687e765a2407",
     "contentHash": "0e4a36bc09e1485d138e4b9dc149e6a3d099ba9e6907c0a154d7b1a64459d2c2",
@@ -8926,6 +8938,12 @@
     "contentHash": "3b8a7bc64ddd203cb70d28c4f435697581e535b38b54d6c7f476254aab0a26ac",
     "repoId": 1518251970,
     "firstSeen": "2026-12-31T08:42:47.846Z"
+  },
+  "cnzgray.agent-swarm@0.6.0": {
+    "commit": "98a4d5a5c776bf1cad9d94515df2776f0edf0954",
+    "contentHash": "f505294c10279914daeead16090e2e8e0871249022045c12b93bd22c8ea8eb37",
+    "repoId": 1518251970,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
   },
   "cnzgray.mattpocock-workflow@0.1.0": {
     "commit": "7728d10cd1c9d5ebdf746c11ac4a8a979324752f",
@@ -12047,6 +12065,12 @@
     "repoId": 1473911070,
     "firstSeen": "2026-12-23T08:19:59.869Z"
   },
+  "dungnt95.mermaid-studio@0.4.0": {
+    "commit": "dec68bfc8829ceb2d59eddcb7af99658c4616b9d",
+    "contentHash": "c6eb91bb5aae53eadcc325c344b395f4515c59e01d28e0c807bad22f04156db8",
+    "repoId": 1473911070,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "dureclaw.dureclaw@0.1.0": {
     "commit": "618f38b96b2b663aa102cec659b4e72cd523447c",
     "contentHash": "ccd38cebfca355a822a33d1c93bf59eca7d7b091015398cebd2bcb31a6cfb579",
@@ -14495,6 +14519,12 @@
     "repoId": 1468822374,
     "firstSeen": "2026-11-23T14:19:09.633Z"
   },
+  "flyingpafnouti.git-graph@0.1.0": {
+    "commit": "9352bc85faf618b962f9ed840e96d532ed0c97dc",
+    "contentHash": "ea05afbd73610371f168ec4b61b2e77c3565c2ec81b443349bdaa0edd07e044f",
+    "repoId": 1519356582,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "flylink-code.chat-gauge@0.3.3": {
     "commit": "1cb1d650488e02a456eb538edb290094dd258790",
     "contentHash": "4f077143cd57f631e95de48d2e94781a72e09bf344d52816467801fda96e28f4",
@@ -16079,6 +16109,12 @@
     "repoId": 1502893590,
     "firstSeen": "2026-12-21T16:44:16.792Z"
   },
+  "grapesjuh.gerrit-review@0.1.0": {
+    "commit": "9e55f01365e3a19d771b50accc5eee283afa5d0e",
+    "contentHash": "0f69456b452425594f62b67602dd56a50115331b985190bec19936b2627b806a",
+    "repoId": 1519322613,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "grblank.tds@0.1.0": {
     "commit": "c368716fb34231fa6a2b769348946b72b55b8159",
     "contentHash": "13e7e6059312037667bcadf909960c0a3bd0714cd709722b3df08cad714a65d5",
@@ -16774,6 +16810,12 @@
     "contentHash": "278d5542c69bc7d600d5485e171c92598e90a6a21eb77b3122cbd1e915135838",
     "repoId": 1505412609,
     "firstSeen": "2026-12-21T09:42:44.748Z"
+  },
+  "harishoss.reopen-tabs@2.0.0": {
+    "commit": "fdab4fbe06da4408dc317403c197792330ac62ac",
+    "contentHash": "3e5e23ab76cace033d50ffa62d14cd38e64eb9cc597f60f3185c8509b7f4767b",
+    "repoId": 1519368640,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
   },
   "harlan1012.milestone-timeline@0.5.4": {
     "commit": "4b1ad0004670756cbeac06e4534a13f604c64517",
@@ -21461,6 +21503,12 @@
     "repoId": 1515473733,
     "firstSeen": "2026-12-31T07:42:40.469Z"
   },
+  "kkfor30.kk-corner-office@1.24.5": {
+    "commit": "39e774e8f098aa362cd272f1eaeaca766cefaacf",
+    "contentHash": "8d2f552b9fdd903b9d90628df74ef8059733237d5db7810f3c38973de0637c49",
+    "repoId": 1515473733,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "klausbegnis.agent-center@0.1.0": {
     "commit": "c726b5c81798cf1ccc0d3a44e4dee0f1cad071c4",
     "contentHash": "92a41e8a73f6675680890878ced01a1f56c9247e35514712002a1174474a90db",
@@ -22775,6 +22823,12 @@
     "repoId": 1518000265,
     "firstSeen": "2026-12-30T12:10:13.125Z"
   },
+  "lgz987031.cosmic-horizon-theme@1.2.1": {
+    "commit": "24a18deb6b4eac3458af16856d1d2efd89aa0e21",
+    "contentHash": "a0044f2a45dd86affdb2f9606fc69cc84bba5a3347596b6d09b189da4e9279ad",
+    "repoId": 1518000265,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "li363920783.nuoda-todo@0.1.0": {
     "commit": "706b2bad778c02acef3c2aa9613d1ff0f9ff8fa4",
     "contentHash": "6b108a13ee9713a491ebc2bf724001bcc973c323324d540c0478f9b703b92e3b",
@@ -23578,6 +23632,12 @@
     "contentHash": "7b638321224aed8ca644733a1d97266c1fd5ab52fd32b217f688030914770976",
     "repoId": 1518959353,
     "firstSeen": "2026-12-31T05:42:40.193Z"
+  },
+  "liuxin-2016.coin-watch@0.2.1": {
+    "commit": "5c24e6ddd8e23a7c14ab715e077b2806dba795af",
+    "contentHash": "fee42bd74cee25ba9289c1fe3bf0928240b4bf6d99db6159717bbefc1f3fc120",
+    "repoId": 1518959353,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
   },
   "liuxin-2016.market-desk@0.6.6": {
     "commit": "39e7083438c3a5ffbfee59d59e80c50d356d3113",
@@ -24754,6 +24814,12 @@
     "contentHash": "20b5847a830d624bb84528bebb3e9d12ef5a5ab18ac63608d918a1c5b88133a3",
     "repoId": 1508184212,
     "firstSeen": "2026-12-30T14:42:30.325Z"
+  },
+  "lyousan.insighter@0.9.0": {
+    "commit": "f6e08bc069722ea4898c58c704d5188eca02deec",
+    "contentHash": "8f7de834d8540e622af7a3353aa4e5db712950d6dd7dbd41097cc4abf622b713",
+    "repoId": 1508184212,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -29597,6 +29663,12 @@
     "repoId": 1491079380,
     "firstSeen": "2026-12-30T16:42:55.385Z"
   },
+  "ngoclinh93qt.bot-factory@0.10.0": {
+    "commit": "77df4237ac2d3e95f714d5eed93f6b35ae70a527",
+    "contentHash": "666e48693c4f44a9b986b53b56f3398673aa6a0f2796656821319e27633b9f35",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "ngoclinh93qt.bot-factory@0.2.0": {
     "commit": "b2a7a7544e776a13ad12f050db6b4acc3ae0c1af",
     "contentHash": "060e58c3584dccfccb832c25c549c77da1184385d27ffe5f99d5fc60f73b887d",
@@ -32885,6 +32957,12 @@
     "repoId": 1519284936,
     "firstSeen": "2026-12-31T10:15:27.522Z"
   },
+  "probakcha.governor@2.0.0": {
+    "commit": "6114254780fc83ea6565acd0a3e8f6b299c855c3",
+    "contentHash": "d0ed14adb95475a66bd4c38dbe0ab4c08d1c6bd67441cd646f117d381012dbe2",
+    "repoId": 1519284936,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
+  },
   "psaren.magpie-monitor@0.1.0": {
     "commit": "6e3de29c0a9bb6c65d44554e45abd2182f6c6a69",
     "contentHash": "1b35e5d95217fcfc586f6f7e21f16dc47abed37cdd0c5d54e0afaca9e8a50138",
@@ -35236,6 +35314,12 @@
     "contentHash": "7ac187ffb9cf080014d55d195437b65e9ec343e19d6cade89b4a5334dfda37d7",
     "repoId": 1446721393,
     "firstSeen": "2026-12-30T21:08:11.512Z"
+  },
+  "satangbudsai.git-control@0.29.5": {
+    "commit": "10da09033e321946844c9078770542604a3b3600",
+    "contentHash": "fb07962d0f1b2eb854cc3dfd8268bd531a49b423d06f419f5e9d35142d5d3411",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
   },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
@@ -44770,6 +44854,12 @@
     "contentHash": "aaa709c965c878779e6edd0c88814e3d2e83bd9cf095d12da91e39c9ea7e0a0e",
     "repoId": 1498836428,
     "firstSeen": "2026-12-17T12:09:27.168Z"
+  },
+  "zaharenok.focus-sidebar@0.2.0": {
+    "commit": "c244873081a6c719e502c9f9232c78c980ebf86a",
+    "contentHash": "f34f7b85916a00ed6a7004d3e71cd7fed5f9b46ecd5843d639c54b118ee9934f",
+    "repoId": 1519365843,
+    "firstSeen": "2026-12-31T11:11:12.510Z"
   },
   "zaneway.war-room@0.1.1": {
     "commit": "a64c4443c3dbec6d98a880675929ccfabc9542e2",
