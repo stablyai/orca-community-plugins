@@ -5531,6 +5531,12 @@
     "repoId": 1517536562,
     "firstSeen": "2026-12-30T06:09:19.817Z"
   },
+  "blueskyxi3.agent-session-monitor@0.7.9": {
+    "commit": "f9331197197d9e8dcfb9f779c2e0e251b62e79b4",
+    "contentHash": "c7c14372cfde407455506ee83f02e70c76b5a58ea6c617abc7b3aade6ff72fef",
+    "repoId": 1517536562,
+    "firstSeen": "2026-12-31T15:42:30.484Z"
+  },
   "bogdancstrike.taiga@0.2.4": {
     "commit": "a5b55d711d31aa44a662750acee6ff861037accd",
     "contentHash": "3e031ddad8eeb74bd0f0abbfcd34a77314db78ddba00327a804879ca205094c1",
@@ -30803,6 +30809,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-31T15:10:26.502Z"
   },
+  "octavioserpe.pr-review@0.11.6": {
+    "commit": "a1413f0252ab2ffafe1c69e90b129243c82474ca",
+    "contentHash": "76c54da55e4e927acfe7ce33e0cef732e0045520b7dff246eef9647c7f31d734",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-31T15:42:30.484Z"
+  },
   "octavioserpe.pr-review@0.2.0": {
     "commit": "8aa6af87d11e199befecbc5f3d4287aff5e5e72d",
     "contentHash": "713a56b85a927c75c56d09ca1f00ba712c84a68e59f760401c706b3a76bf5a8f",
@@ -37060,6 +37072,12 @@
     "contentHash": "75c1d7a31b4376962b6116b0014a7cb4da767a640a6a07963c2f9673b824d542",
     "repoId": 1511946135,
     "firstSeen": "2026-12-29T15:11:52.442Z"
+  },
+  "skillguild-ai.codespaces-for-orca@0.2.0": {
+    "commit": "4260d8f63ae3af9cc17b3e64fd81f0112537d450",
+    "contentHash": "38258a347000c75f1e3db0903cbe7c70a458883a73a9062252be48d089a060cd",
+    "repoId": 1511946135,
+    "firstSeen": "2026-12-31T15:42:30.484Z"
   },
   "skillguild-ai.heyfleet@0.5.1": {
     "commit": "81804ea9c2da3ef7392aacaf540283f330d133df",
