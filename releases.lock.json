@@ -12239,6 +12239,24 @@
     "repoId": 1473911070,
     "firstSeen": "2026-12-31T11:11:12.510Z"
   },
+  "duoweitree.dingtalk@0.5.0": {
+    "commit": "21aaa92a787ef06b583e0dbf3ae81f43cea3adbb",
+    "contentHash": "326a5de86dedc1b13fdb3c4beadbf5114bb01d8d288d61646e5d5173e0994730",
+    "repoId": 1516079694,
+    "firstSeen": "2026-12-31T21:10:09.970Z"
+  },
+  "duoweitree.mail@0.1.4": {
+    "commit": "b4af667a9b62562b73c1f865a377c20e97b1ab56",
+    "contentHash": "d5db0525443d0e8b051fa7aff7e5141aebd2bfc4c811590ae17d569e071cf016",
+    "repoId": 1519254006,
+    "firstSeen": "2026-12-31T21:10:09.970Z"
+  },
+  "duoweitree.shared-space@0.2.3": {
+    "commit": "e05948b7568837674b55d1395e3d6cd9c0bca4a6",
+    "contentHash": "7dced44f7ac2f948fb2d982efa1d4759af8dcb65c9cc74b05d78f00368e757ac",
+    "repoId": 1516233173,
+    "firstSeen": "2026-12-31T21:10:09.970Z"
+  },
   "dureclaw.dureclaw@0.1.0": {
     "commit": "618f38b96b2b663aa102cec659b4e72cd523447c",
     "contentHash": "ccd38cebfca355a822a33d1c93bf59eca7d7b091015398cebd2bcb31a6cfb579",
@@ -20183,6 +20201,12 @@
     "repoId": 1519346181,
     "firstSeen": "2026-12-31T20:09:31.671Z"
   },
+  "jensenhedev.codex-relay-guard@0.12.0": {
+    "commit": "bee39b64d56fa28674a98a651c53480f24975113",
+    "contentHash": "16f2d978c0a8190effa57566ce399a36c498cbfa21326598ef0c249411f65478",
+    "repoId": 1519346181,
+    "firstSeen": "2026-12-31T21:10:09.970Z"
+  },
   "jeong-jae-hun.ping-inbox@0.5.0": {
     "commit": "ace1b66d3949968b4d6ee705c5f06cfc976c57a3",
     "contentHash": "e1703f3cc23bd62bb4351a0ad43294049cc8384afa429a7c6eeff4a177879a37",
@@ -24988,6 +25012,12 @@
     "contentHash": "5c75c2bc8ee3f25254a63431b1543f096070cbc02a557e766b726d4b3e097929",
     "repoId": 1503727398,
     "firstSeen": "2026-12-27T22:09:01.721Z"
+  },
+  "lyh20073.intelligent-ui@4.16.0": {
+    "commit": "b40086cbf8bc3a8a592b05097b7c7f721e04a88f",
+    "contentHash": "d9e8377064b7c941c9ac6c58d9272d775c57f2f9f32858c4efcc4f9957ae9ce6",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-31T21:10:09.970Z"
   },
   "lyh20073.intelligent-ui@4.2.0": {
     "commit": "3be599e0e2dc59e16ea2c219d7854917f5b134ab",
@@ -40828,6 +40858,12 @@
     "contentHash": "09138421420c43ef90b078e1f8a472e802abd5b0165c7894b113f71759813f8d",
     "repoId": 1467371231,
     "firstSeen": "2026-12-31T20:42:02.579Z"
+  },
+  "vann-dev.indonesian@0.36.1": {
+    "commit": "fe9f60a1061813585d66668296a1f3b5aee01b56",
+    "contentHash": "ba2ed7463e7d9dec4d203ed72ffbec7a4ffe142a145d073e4151581dcbf47e71",
+    "repoId": 1467371231,
+    "firstSeen": "2026-12-31T21:10:09.970Z"
   },
   "vann-dev.indonesian@0.4.0": {
     "commit": "ebb3066af57049172211c844c733c58cb91c234a",
