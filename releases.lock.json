@@ -33179,6 +33179,12 @@
     "repoId": 1519284936,
     "firstSeen": "2026-12-31T14:19:17.738Z"
   },
+  "probakcha.governor@4.0.0": {
+    "commit": "39a0fca2ab336fd237f96a4d556778ba297f045f",
+    "contentHash": "9fc901ac25e8c3e773a2d8c2a93cec0517354d269cfdf943060e0926cc7b8e78",
+    "repoId": 1519284936,
+    "firstSeen": "2026-12-31T14:42:12.997Z"
+  },
   "psaren.magpie-monitor@0.1.0": {
     "commit": "6e3de29c0a9bb6c65d44554e45abd2182f6c6a69",
     "contentHash": "1b35e5d95217fcfc586f6f7e21f16dc47abed37cdd0c5d54e0afaca9e8a50138",
@@ -39376,6 +39382,12 @@
     "contentHash": "b651af9e2f6efeff7f45150910ab32ee3af09260e8c709caaa95dc0d7d27fe65",
     "repoId": 1514001004,
     "firstSeen": "2026-12-29T23:42:28.267Z"
+  },
+  "thorstenlenzen.agent-file-graph@0.11.1": {
+    "commit": "edd5a36545711d2acc319b985714f9531a7c16bf",
+    "contentHash": "7091b57085601217748f45fb8c624ba03b8250fd745a870dd9b9decbeabfc3b8",
+    "repoId": 1514001004,
+    "firstSeen": "2026-12-31T14:42:12.997Z"
   },
   "thorstenlenzen.agent-file-graph@0.9.0": {
     "commit": "827d26b37e9aeca211c7b9fc7086c70ebce2a5c1",
