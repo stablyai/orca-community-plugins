@@ -12293,11 +12293,23 @@
     "repoId": 1516079694,
     "firstSeen": "2026-12-31T21:10:09.970Z"
   },
+  "duoweitree.dingtalk@0.6.0": {
+    "commit": "35a5faf36009888ee7d2d707be7b7606684516eb",
+    "contentHash": "64b9fe468df16c29e8dd9741a03b4dbb94733a22c684f70a3e66c2527fb96040",
+    "repoId": 1516079694,
+    "firstSeen": "2027-01-01T04:09:29.116Z"
+  },
   "duoweitree.mail@0.1.4": {
     "commit": "b4af667a9b62562b73c1f865a377c20e97b1ab56",
     "contentHash": "d5db0525443d0e8b051fa7aff7e5141aebd2bfc4c811590ae17d569e071cf016",
     "repoId": 1519254006,
     "firstSeen": "2026-12-31T21:10:09.970Z"
+  },
+  "duoweitree.mail@0.2.0": {
+    "commit": "b3729e8cf9ad728a75b62ee2a2c7ca17394c5c82",
+    "contentHash": "2a6c95032d9c570de611f1a25552e354ada7bc656054263bc8f553c40d8cb259",
+    "repoId": 1519254006,
+    "firstSeen": "2027-01-01T04:09:29.116Z"
   },
   "duoweitree.shared-space@0.2.3": {
     "commit": "e05948b7568837674b55d1395e3d6cd9c0bca4a6",
@@ -16552,6 +16564,12 @@
     "contentHash": "593aea06dafc8fb7ef238ecea7579abda6c93c9c292407d0d0329e7cced0c463",
     "repoId": 1466298954,
     "firstSeen": "2026-11-21T09:42:18.865Z"
+  },
+  "guanyue91141.python-runner@1.0.0": {
+    "commit": "3456b8aaa71a83f2ad42c8ac03e7a0f908d431f3",
+    "contentHash": "2ede7df996aac210b985365264e6dbaaaa7d6afc5e2022eee326ea6461d16d8f",
+    "repoId": 1520153044,
+    "firstSeen": "2027-01-01T04:09:29.116Z"
   },
   "guihirsch.bot-blobs@1.0.0": {
     "commit": "168d76b0d85a04277385263604bedaaf0ff8d021",
@@ -37480,6 +37498,12 @@
     "contentHash": "a0ec80e763a0519c70b849d5a3f6da979fb1b63a49974398d166a1ac27d50764",
     "repoId": 1520138296,
     "firstSeen": "2027-01-01T03:43:30.107Z"
+  },
+  "skaengus2012.android-logcat@0.3.2": {
+    "commit": "eda56abb693a967550f3150e532f4787a3ae8192",
+    "contentHash": "eeaf08d3632d0107dadc1576985dc3e6f18ba6ccde767def1ac3c8b1425dabf8",
+    "repoId": 1520138296,
+    "firstSeen": "2027-01-01T04:09:29.116Z"
   },
   "skillguild-ai.codespaces-for-orca@0.1.0": {
     "commit": "6bf9cb19d4f3cedd874ef17584615e083e024146",
