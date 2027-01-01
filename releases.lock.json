@@ -5627,6 +5627,12 @@
     "repoId": 1520570552,
     "firstSeen": "2027-01-01T19:42:38.807Z"
   },
+  "blksh3p.rhythm@0.7.0": {
+    "commit": "7925cc969c14d1a03ea35bc8a0d783511609ab93",
+    "contentHash": "35069a4e4c03c44719c68d8bedd27aee883f989f1545fc1ad44e3e5d69f59201",
+    "repoId": 1520570552,
+    "firstSeen": "2027-01-01T20:42:19.772Z"
+  },
   "blueskyxi3.agent-session-monitor@0.6.6": {
     "commit": "fc40acd4a38b2aa6f0335cfe5cdd0923c25ced23",
     "contentHash": "9d7fb2c7c909e0af1494579701ce4f2e72ef5e7d8a04d18ffdf8c42aed86b986",
@@ -40594,6 +40600,12 @@
     "contentHash": "7091b57085601217748f45fb8c624ba03b8250fd745a870dd9b9decbeabfc3b8",
     "repoId": 1514001004,
     "firstSeen": "2026-12-31T14:42:12.997Z"
+  },
+  "thorstenlenzen.agent-file-graph@0.12.1": {
+    "commit": "2d9e8bd62a0019b2f6b62015ade39ef4e5bd9946",
+    "contentHash": "4cc02131ac6b7ce7b1786062cbdbf58195e688dc9570e7af57d34cf6d4d4f876",
+    "repoId": 1514001004,
+    "firstSeen": "2027-01-01T20:42:19.772Z"
   },
   "thorstenlenzen.agent-file-graph@0.9.0": {
     "commit": "827d26b37e9aeca211c7b9fc7086c70ebce2a5c1",
