@@ -7463,6 +7463,12 @@
     "repoId": 1515780906,
     "firstSeen": "2026-12-30T08:43:08.083Z"
   },
+  "chaindead.omp-orca@0.0.7": {
+    "commit": "3b2b77b7da2550d5b07f3ad479a7f425395bb795",
+    "contentHash": "d4ab2d6d771b7c2ed8f8d959b440fdb275c08a931e61cf5407fe8ce452c98aed",
+    "repoId": 1515780906,
+    "firstSeen": "2027-01-01T12:42:35.208Z"
+  },
   "chandraliuswanto.subagent-graph@0.4.1": {
     "commit": "c7a535b4b73abe2aa93b06b2ee59fce8eb44aed6",
     "contentHash": "dbe0e8477ad5347b23fe6c365cba720619eeb39f39977e00a86161e7a1e7de58",
@@ -15154,6 +15160,12 @@
     "contentHash": "4b3a9c2c011efd88ad484c83aaa32f394f114def587a1c9d41b08cdcf79b06da",
     "repoId": 1144426863,
     "firstSeen": "2026-12-29T20:16:21.463Z"
+  },
+  "frehu.fresh-file-explorer@1.24.0": {
+    "commit": "87f89a44a5b9b509626956197f22653a42653d4b",
+    "contentHash": "787c69cca4f34836736e0b3544e05eb72c07f3f0666ea17d86905f753235b287",
+    "repoId": 1144426863,
+    "firstSeen": "2027-01-01T12:42:35.208Z"
   },
   "fromnextworld.agent-factory-lab@0.1.0": {
     "commit": "649cc6c835237b91e6b7d3c986b6038981643f34",
