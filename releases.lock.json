@@ -2543,6 +2543,12 @@
     "repoId": 1511637323,
     "firstSeen": "2026-12-31T13:42:36.382Z"
   },
+  "allen0039.agy-scout@0.1.36": {
+    "commit": "1a3df115459169d83eaf03cf98edccd77b490f29",
+    "contentHash": "7f8811ddb643db64f4420c9efe51ed3153747d3e8f114a4f3996093f652d4f74",
+    "repoId": 1511637323,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
+  },
   "allen0039.agy-scout@0.1.4": {
     "commit": "9023c4749352923510923ca1a8d0abbc913ede70",
     "contentHash": "ce64b807884a230c90db17ec392f8d95b2be6a84e4d0f01edaa6ce3602cf3754",
@@ -5572,6 +5578,12 @@
     "contentHash": "6735127f6892764d3c7ab1ae90ad42930cfe2d0cf07ae769074e02e4c435ca56",
     "repoId": 1520570552,
     "firstSeen": "2027-01-01T13:42:33.879Z"
+  },
+  "blksh3p.rhythm@0.4.0": {
+    "commit": "f3c1eeaad9fbbb10c38fe45017f85c02c802d96d",
+    "contentHash": "53ce8775a9065f5e391c852c78d0b336281c7400ecf098ce709ff5a5a4bb60f6",
+    "repoId": 1520570552,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
   },
   "blueskyxi3.agent-session-monitor@0.6.6": {
     "commit": "fc40acd4a38b2aa6f0335cfe5cdd0923c25ced23",
@@ -10318,6 +10330,12 @@
     "contentHash": "1178b152373c39d130738a18fe3da5dbc965fb4cc1a2cd1302db34024af513f5",
     "repoId": 1500897629,
     "firstSeen": "2027-01-01T11:08:53.423Z"
+  },
+  "danceiny.harness@0.2.26": {
+    "commit": "8c98459a0ab3746ee5225e2e9f747f3a7343b8ef",
+    "contentHash": "4fc90a59060627b89026d44aa1e6e0f105b12c68be4d18acaf3e0511294cffa1",
+    "repoId": 1500897629,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
   },
   "danceiny.harness@0.2.3": {
     "commit": "f4f1d05a56b3c59f2fe9498dcfb6a76388a178d6",
@@ -18275,6 +18293,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-31T15:10:26.502Z"
   },
+  "hyperherox.fixly@0.37.0": {
+    "commit": "37f9d989d190fce27faea32e3896073f1dd1c4af",
+    "contentHash": "bff2701804a5351d7428f9c0acd6291ee476d87e540b51fb495b92361db28bee",
+    "repoId": 1501741176,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
+  },
   "hyunmoahn.agent-threads@0.1.1": {
     "commit": "6dff37cf2eda7caebc9d5197ed83d7d621a7220e",
     "contentHash": "aef8d822e9664535768f76ce1b4777a9434e5694161835842ab5f408249dcda6",
@@ -18406,6 +18430,12 @@
     "contentHash": "83755c66cfff8bda5e9b130d3ad6ffef511770f15bb92c4f57d01dc79d540058",
     "repoId": 1507278416,
     "firstSeen": "2026-12-30T16:42:55.385Z"
+  },
+  "iamroma.running-thread-board@1.0.0": {
+    "commit": "9700aa97ca37ac30ba8b8fe76c1238fca7cd5245",
+    "contentHash": "ca22316981b9c7760ffaae7d3177fd84a3b785b2fb521186325e1526ee550be3",
+    "repoId": 1507278416,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
   },
   "ianluo.orange-robot@0.2.0": {
     "commit": "9d56ca2615763a15e22ff55c52f7987c7fa8d1fb",
@@ -27436,6 +27466,12 @@
     "contentHash": "0a5a170a2e2acb16bd06713798e5ca778c3d4f2a02690e7d4601ab4e13d9e5d5",
     "repoId": 1338165220,
     "firstSeen": "2027-01-01T14:42:47.121Z"
+  },
+  "mazhenxiao.repo-wiki@0.1.5": {
+    "commit": "60681db7dcf4c4216845502058ede71b20ce6bad",
+    "contentHash": "3437f80a80b03522dceea785c478f6aa113b61de013eaf3667e28ff287f8bee4",
+    "repoId": 1338165220,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
   },
   "mberetvas.dbt-syntax@0.1.0": {
     "commit": "298d18caa10099494ded4a67c0c78fa44dc453ea",
@@ -37145,6 +37181,12 @@
     "repoId": 1500770450,
     "firstSeen": "2026-12-29T19:42:50.306Z"
   },
+  "sergionius.flutter-toolkit@1.11.0": {
+    "commit": "fafd5566125d4dff15d939364a2e78b3f2b452ce",
+    "contentHash": "0a56982297ebf18e2adce5cdf7f63d74a3ef5bd6262d783666b0951589a917d0",
+    "repoId": 1500770450,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
+  },
   "sergionius.flutter-toolkit@1.2.0": {
     "commit": "6b2a6eda43926d2ae329da92e7f7e3038679fa80",
     "contentHash": "49bc2be20375b2680613234eaa8cf38e41084a70b7fdc14ff2d2f63048465f43",
@@ -39430,6 +39472,12 @@
     "contentHash": "f6d2960db0d35d54192b71504fffebbaaf7b8b6766f39397f70642083d8f9bfd",
     "repoId": 1507766140,
     "firstSeen": "2026-12-24T15:09:13.551Z"
+  },
+  "svillebrun.claude-usage-live@0.1.6": {
+    "commit": "f6687de39a7c35e2235dd090c0ae4de9f6c2382c",
+    "contentHash": "67521e9f13e97866295ef6c8b779b4689fe2143ba020bac6763aa8dc088f089a",
+    "repoId": 1507766140,
+    "firstSeen": "2027-01-01T15:11:23.252Z"
   },
   "swak-inc.swak-markdown@1.0.0": {
     "commit": "891e4d9b70a4d409f8ad0b4aed21234536bbf4d1",
