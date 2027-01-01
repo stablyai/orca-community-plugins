@@ -6347,6 +6347,12 @@
     "repoId": 1516139172,
     "firstSeen": "2026-12-31T17:09:32.308Z"
   },
+  "bryanyue.gemini-bridge@0.3.0": {
+    "commit": "100b503d38fda480bc15a7c9288c4ab11a709f1e",
+    "contentHash": "baa063cee83adb98bc080f276bdb1ce11f8a8d596eab1a3423ec0e6a09c775d4",
+    "repoId": 1516139172,
+    "firstSeen": "2027-01-01T01:16:53.993Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -31066,6 +31072,12 @@
     "contentHash": "c30756ec3d49fc90edae1591589041dc8e03e855c3386730cc98f5e73e605ded",
     "repoId": 1504576533,
     "firstSeen": "2026-12-31T16:42:37.543Z"
+  },
+  "octavioserpe.pr-review@0.12.1": {
+    "commit": "97ef386522c4973b81afd4255e844e3d36851ddc",
+    "contentHash": "cc75f2f2ef09119c6efaf49362bee86acbdc53c0972bb01249e9598c3aa2839c",
+    "repoId": 1504576533,
+    "firstSeen": "2027-01-01T01:16:53.993Z"
   },
   "octavioserpe.pr-review@0.2.0": {
     "commit": "8aa6af87d11e199befecbc5f3d4287aff5e5e72d",
