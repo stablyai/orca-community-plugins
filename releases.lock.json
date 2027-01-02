@@ -14063,6 +14063,12 @@
     "repoId": 1444892043,
     "firstSeen": "2026-11-13T05:38:55.714Z"
   },
+  "etherll.usage-insights@1.3.1": {
+    "commit": "68367cfb6833d4bd08916825d70631a61cd5cadf",
+    "contentHash": "30e4b9a96cdde6202de8080a08351bb64c505bba8a3928d568510001a1e70723",
+    "repoId": 1444892043,
+    "firstSeen": "2027-01-02T09:09:21.520Z"
+  },
   "euansuuu.worktree-monitor@0.1.0": {
     "commit": "0e509e0adc65661a0bd7af1b11931003826b89f3",
     "contentHash": "792f4f58d9d70195e020676c7b84859422ba632f9ea2eef640fd7b72cc1e4539",
@@ -26435,6 +26441,12 @@
     "repoId": 1521128908,
     "firstSeen": "2027-01-02T02:09:31.772Z"
   },
+  "marcusvinicius-io.lid-awake@1.0.0": {
+    "commit": "000baf7d6427db52f4eef8dd14dd076d99ca760d",
+    "contentHash": "6d1feb637b43069813051456041203c1f3e2343fe412b4c782cdda1204585900",
+    "repoId": 1521128908,
+    "firstSeen": "2027-01-02T09:09:21.520Z"
+  },
   "markup-carve.carve-preview@0.2.0": {
     "commit": "e5f49c5ddf6050c874829f595ac6ef4cd700c3a6",
     "contentHash": "d72b5b364b9a10c115cda83144ddda0cff3642289cb928964a54e0cda26779ba",
@@ -30850,6 +30862,12 @@
     "contentHash": "8e8897c645c2475851ea882da41a5adb78a8e5bbbd6441b6734c5a882a48db0f",
     "repoId": 1447300057,
     "firstSeen": "2026-12-17T10:42:38.926Z"
+  },
+  "natsumune.sub2api-usage@0.3.2": {
+    "commit": "ecf3702ad7458b8d3b3f134fff351fc07353309c",
+    "contentHash": "b4b0f6d4809e78a89af4e2044a005ec392409274ae2e9dd08a3c9460b008228b",
+    "repoId": 1521502531,
+    "firstSeen": "2027-01-02T09:09:21.520Z"
   },
   "nemreaper.nem-obsidian@1.1.2": {
     "commit": "b8022129e38fbc465fa49486603f7cf205779cac",
@@ -37049,6 +37067,12 @@
     "repoId": 1446721393,
     "firstSeen": "2027-01-02T00:48:31.641Z"
   },
+  "satangbudsai.git-control@0.29.8": {
+    "commit": "ffcbac61e37ac4476f558b0e02613840df29259a",
+    "contentHash": "cb1b370e179dffe79c37a061f0fafcce4dc13a35783175123b22568ee21a4fcc",
+    "repoId": 1446721393,
+    "firstSeen": "2027-01-02T09:09:21.520Z"
+  },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
     "contentHash": "60a2104bc4ef2e338672cb61aa392cb41ca076893044d13bfbdc8e6fa817d713",
@@ -39382,6 +39406,18 @@
     "contentHash": "4684cd06390435436a84de2182453859ccd35a6a1c32abe126a280cc0adf2545",
     "repoId": 1499216579,
     "firstSeen": "2026-12-16T12:42:51.122Z"
+  },
+  "spock-wen.cangjie-mcp@0.1.0": {
+    "commit": "8cafc29bf43b1505482d8cc477675f623aaaf2d4",
+    "contentHash": "0a242559e1b5593a34be6fc7af818f33edf56ae40b16734e4f61c318e8a43f50",
+    "repoId": 1521522870,
+    "firstSeen": "2027-01-02T09:09:21.520Z"
+  },
+  "spock-wen.cangjie-syntax@0.1.0": {
+    "commit": "9c7fc87f8f0fb5f0a6709d55e548688e30d6a274",
+    "contentHash": "478646b19cf8ae6d9782823b24111ede07228decd860e790080b2b29e993e858",
+    "repoId": 1521522771,
+    "firstSeen": "2027-01-02T09:09:21.520Z"
   },
   "spscream.fairway@0.10.1": {
     "commit": "8549e3411b9d82c50095c4645cc9e28a3b625b45",
