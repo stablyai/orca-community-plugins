@@ -905,6 +905,12 @@
     "repoId": 1472186671,
     "firstSeen": "2026-12-24T11:42:38.218Z"
   },
+  "ablause.github-pull-requests@0.3.0": {
+    "commit": "764e605567f8c3642059fbaf6623a7d2d07eb7b5",
+    "contentHash": "2a4f2784209f08ac30a06458cde7ce4b71aebfb058003ab01b99b8606ce4de88",
+    "repoId": 1472186671,
+    "firstSeen": "2027-01-02T09:42:44.115Z"
+  },
   "abu-shotai.shotai-bot-templates@0.1.1": {
     "commit": "2251fc771e9294f10e84115ab6b52ba0b42b028e",
     "contentHash": "56df830b59fc0079420ec806db71866550168f3242edb7f7328e479c499e67c1",
@@ -2596,6 +2602,12 @@
     "contentHash": "edabb73d8d8a33ff152f3373c1fb9ada1d78d3089d1480d87b2d14d2754958eb",
     "repoId": 1511637323,
     "firstSeen": "2027-01-02T03:42:14.203Z"
+  },
+  "allen0039.agy-scout@0.1.38": {
+    "commit": "9a0607483d82c26544d11bf27542b239ea420121",
+    "contentHash": "dbacbee4e7de31aed2a57d601ee2337315925bb7d514bafadb5d3625d03450ce",
+    "repoId": 1511637323,
+    "firstSeen": "2027-01-02T09:42:44.115Z"
   },
   "allen0039.agy-scout@0.1.4": {
     "commit": "9023c4749352923510923ca1a8d0abbc913ede70",
@@ -9292,6 +9304,12 @@
     "contentHash": "654670896dd6eac6c1a70004199462db21a5440751f33ca01016f3a2a70201fe",
     "repoId": 1513533908,
     "firstSeen": "2027-01-02T06:44:21.722Z"
+  },
+  "cnxlx318.agent-canvas@0.1.91": {
+    "commit": "83054e962d582d5264c2229bbf2abe9a603d08a6",
+    "contentHash": "62987dd5bf6cacb546787cf88ccd9055e43a5ad66c8f4d1e41931dfe118299d6",
+    "repoId": 1513533908,
+    "firstSeen": "2027-01-02T09:42:44.115Z"
   },
   "cnzgray.agent-swarm@0.1.0": {
     "commit": "aa1cb706dbfaba5d99a534c832eb51cab70efef9",
@@ -39413,11 +39431,23 @@
     "repoId": 1521522870,
     "firstSeen": "2027-01-02T09:09:21.520Z"
   },
+  "spock-wen.cangjie-mcp@0.1.1": {
+    "commit": "23aa78e9d273d91c19fb0362210ecc6fd542d0cc",
+    "contentHash": "2548287fbdd8e08ac9cd3da6d78af656a879af0d2ab6c12212801bed104648e5",
+    "repoId": 1521522870,
+    "firstSeen": "2027-01-02T09:42:44.115Z"
+  },
   "spock-wen.cangjie-syntax@0.1.0": {
     "commit": "9c7fc87f8f0fb5f0a6709d55e548688e30d6a274",
     "contentHash": "478646b19cf8ae6d9782823b24111ede07228decd860e790080b2b29e993e858",
     "repoId": 1521522771,
     "firstSeen": "2027-01-02T09:09:21.520Z"
+  },
+  "spock-wen.cangjie-syntax@0.1.1": {
+    "commit": "493eb1d5904d0e14c8b5afa95a01e3bbd677c29d",
+    "contentHash": "d63ebe2f41b23bb411e435bb7f37a675dbb75c0c298214b6eb8704009f8b0eb6",
+    "repoId": 1521522771,
+    "firstSeen": "2027-01-02T09:42:44.115Z"
   },
   "spscream.fairway@0.10.1": {
     "commit": "8549e3411b9d82c50095c4645cc9e28a3b625b45",
