@@ -4883,6 +4883,12 @@
     "repoId": 1491592400,
     "firstSeen": "2026-12-10T17:19:58.181Z"
   },
+  "batyan45.nested-git@1.0.0": {
+    "commit": "288ce04ea2dc0288cef4a328939df9bbc4069fc8",
+    "contentHash": "addcd8102e937ddaeafd24e6b440f24a4847ed85cb8761cdd68bb14179dd7b43",
+    "repoId": 1521727053,
+    "firstSeen": "2027-01-02T14:09:03.232Z"
+  },
   "bautistapessagno.calendar@0.2.0": {
     "commit": "cdf2dbd047036e44f3319dea7f4dc42f1706a1a0",
     "contentHash": "6c716fd062d2db00b98e694e477c861eb34cc8338334e614d656c68cf5aae179",
@@ -9401,6 +9407,12 @@
     "repoId": 1518251970,
     "firstSeen": "2026-12-31T17:09:32.308Z"
   },
+  "cnzgray.agent-swarm@0.8.1": {
+    "commit": "6182e208beb62f1ddb3a0111a7dddb1375274c10",
+    "contentHash": "77ebbda1149054be4c59100afee68901cf8f849acf4af0cb46f927cd94facbb5",
+    "repoId": 1518251970,
+    "firstSeen": "2027-01-02T14:09:03.232Z"
+  },
   "cnzgray.mattpocock-workflow@0.1.0": {
     "commit": "7728d10cd1c9d5ebdf746c11ac4a8a979324752f",
     "contentHash": "b0c31578c9e65a59d3fecadd23aed8278073eb6b211a1e2022e474cdeec1e6c9",
@@ -10582,6 +10594,12 @@
     "contentHash": "11caf857214ca34d6f26ec4ddeb3cb4e8b16687777804c3850a5aefdef741ff7",
     "repoId": 1500897629,
     "firstSeen": "2026-12-23T11:09:44.624Z"
+  },
+  "danceiny.harness@0.2.31": {
+    "commit": "ec9efab0a79ff196ddcee178192c23f9f717a692",
+    "contentHash": "53a32db41f80c7819a4719f9f773286327af23b8ce4e3dee3096a3a4516f2526",
+    "repoId": 1500897629,
+    "firstSeen": "2027-01-02T14:09:03.232Z"
   },
   "danceiny.harness@0.2.4": {
     "commit": "72448a6388e7f3f146d68c53949aeb955d3bf6ca",
@@ -14171,6 +14189,12 @@
     "repoId": 1444892043,
     "firstSeen": "2027-01-02T09:09:21.520Z"
   },
+  "etherll.usage-insights@1.4.0": {
+    "commit": "cc0295b645a809314c40b0a49302194335fcdc9b",
+    "contentHash": "c8b353c3450e9fe22d895218b24c4e0f2339f8428a8d58f7dec6dd1737faf9b9",
+    "repoId": 1444892043,
+    "firstSeen": "2027-01-02T14:09:03.232Z"
+  },
   "euansuuu.worktree-monitor@0.1.0": {
     "commit": "0e509e0adc65661a0bd7af1b11931003826b89f3",
     "contentHash": "792f4f58d9d70195e020676c7b84859422ba632f9ea2eef640fd7b72cc1e4539",
@@ -17729,6 +17753,12 @@
     "repoId": 1464655391,
     "firstSeen": "2027-01-02T12:18:31.424Z"
   },
+  "hakimsjo.github-actions-quota@0.1.2": {
+    "commit": "f164d1735e39507b932e8db14ca3c6f723be830e",
+    "contentHash": "d3f82d13e86e17b044cee83816f5d4bb0d7fa5f16b0bb3c045fa3e87496c63c8",
+    "repoId": 1464655391,
+    "firstSeen": "2027-01-02T14:09:03.232Z"
+  },
   "hakimsjo.github-workflows@0.1.0": {
     "commit": "2d249b4a6bc6856cf1621bc0f6907a99aee75d59",
     "contentHash": "fbc460be6f75af3083f1190c1645f2a3eb2b9c6998b537ddcaefba8ee5ea3041",
@@ -17740,6 +17770,12 @@
     "contentHash": "cf3ea7742466d1bbbbb20ca3dfee27ff600f900d55a7dcf45ee5e8628bb627d3",
     "repoId": 1464698081,
     "firstSeen": "2027-01-02T12:18:31.424Z"
+  },
+  "hakimsjo.github-workflows@0.1.2": {
+    "commit": "eb0bd314d834229f9421553eb925dc28eb7b7f61",
+    "contentHash": "29304fd214d664f1d1f17564f7ad791665966a1e987639d0106787e516320adb",
+    "repoId": 1464698081,
+    "firstSeen": "2027-01-02T14:09:03.232Z"
   },
   "hamntood.omega-theme@1.0.0": {
     "commit": "e736186469b06735e25231b7de7dae3a80f97283",
