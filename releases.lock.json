@@ -9383,6 +9383,12 @@
     "repoId": 1513533908,
     "firstSeen": "2027-01-02T15:21:52.209Z"
   },
+  "cnxlx318.agent-canvas@0.1.93": {
+    "commit": "0977a0ba1f1660c02f324d7e53ca146e48bb9749",
+    "contentHash": "c70b767b4bcf90424a41ff0a34da7117094ffd4018fbb64ccc86c8baf0754377",
+    "repoId": 1513533908,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
+  },
   "cnzgray.agent-swarm@0.1.0": {
     "commit": "aa1cb706dbfaba5d99a534c832eb51cab70efef9",
     "contentHash": "8f4016474e38c69fca1aa35fcaf928e2c02571ed1e19c5f8207e8de679b49e05",
@@ -11272,6 +11278,12 @@
     "contentHash": "4857bf8e458a11d99ef2a5e552cc390c6cad6b13c7621e30747a1173dc597e53",
     "repoId": 1494279682,
     "firstSeen": "2026-12-21T16:44:16.792Z"
+  },
+  "deaglepc.pulse-monitor@2.0.0": {
+    "commit": "fd8024ad144814530f429650068c0948ecb4928f",
+    "contentHash": "1065ad59eb9f466c7fe6da5492997b5cfaf739b881fa7f81399c125eecf16a09",
+    "repoId": 1494279682,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
   },
   "deaglepc.telegram-bridge@0.1.0": {
     "commit": "1009fff713961fe53b28640f96774e34b8f854c4",
@@ -21886,6 +21898,12 @@
     "contentHash": "ad89f842e1fac2d7007e08581bd5df14244324f4825171f306de7e57ce1577e0",
     "repoId": 1495301434,
     "firstSeen": "2027-01-01T11:08:53.423Z"
+  },
+  "jsnzwu.global-pins@0.1.1": {
+    "commit": "458fb6324bdec803ae9a67775988795100872fad",
+    "contentHash": "8a3820609b595b15e639f89af137b41e78038f20efe597db70ba6491d5abf648",
+    "repoId": 1495301434,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
   },
   "juancristobalmm.smart-host-session-tree@1.0.0": {
     "commit": "c93cf7c833f81714f1e1d29c1738e3bad7578f79",
@@ -33149,6 +33167,12 @@
     "repoId": 1521756901,
     "firstSeen": "2027-01-02T13:42:12.121Z"
   },
+  "oozoofrog.swift-syntax@0.2.0": {
+    "commit": "1ea15fa9735f7c5b604615a1b78a66608168ae5c",
+    "contentHash": "76bc2fe6344746fb433edee4b6849ba66314823b66d16e1158cfc047853fb891",
+    "repoId": 1521756901,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
+  },
   "openais666-sys.kimi-api-balance@1.0.0": {
     "commit": "f75a2cb88ad5bb7d5a255ffe5fcc31772e80cac4",
     "contentHash": "8ecb837f52e15547f142b6a07c4718bc06377d78722c5dcfc52bcce08a803f94",
@@ -38963,6 +38987,12 @@
     "repoId": 1511946135,
     "firstSeen": "2027-01-01T05:16:32.802Z"
   },
+  "skillguild-ai.heyfleet@0.10.0": {
+    "commit": "82639a108503dee015fbcbfaa921ffb098b7ecde",
+    "contentHash": "f7737e397d35fdd905a8b9346aef5bddf26e591c9781c7dd3770555e48233504",
+    "repoId": 1508734022,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
+  },
   "skillguild-ai.heyfleet@0.5.1": {
     "commit": "81804ea9c2da3ef7392aacaf540283f330d133df",
     "contentHash": "2958c9f8eef1f95d92a11d92188cedda59c37e39c33746a604d829b350c2a378",
@@ -42298,6 +42328,12 @@
     "contentHash": "8acc2b9f9845eca2d2bcb33e412fbade7205220b2b7f42d1c1b7ce6250029853",
     "repoId": 1521575528,
     "firstSeen": "2027-01-02T10:08:55.156Z"
+  },
+  "turytsia.task-changes@0.3.0": {
+    "commit": "62dcd5cf660fb993c46b66219b94cdc7d5e74239",
+    "contentHash": "72c8c0eb17e6d6940e21c8a775ffde35d7a5bcd23ea0fe350c8dc6dfdd3ea92e",
+    "repoId": 1521575528,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
   },
   "tux65.token-pilot@0.1.0": {
     "commit": "bb4a7bf7852dfab59d6f98b17b613757cb968624",
@@ -47440,6 +47476,12 @@
     "contentHash": "2ba08df65eb5c8e943e6be97def83e3232f6d8980caf9ffd64e3f2706d4e86e2",
     "repoId": 1521155585,
     "firstSeen": "2027-01-02T09:15:16.654Z"
+  },
+  "yuzebin.side-terminal@0.2.1": {
+    "commit": "a84358f1af909bc9a271bff88f7528b3ee3d5f9f",
+    "contentHash": "2a6e5a4d8df99d378508ddf7a2e854d2c15dd0579b4afeafa6bd00c86d9beb39",
+    "repoId": 1521155585,
+    "firstSeen": "2027-01-02T16:10:32.960Z"
   },
   "yx1aoq1.pixel-office@0.1.0": {
     "commit": "a2fde059d36a6db4666f352cac32b37e0c091ba2",
