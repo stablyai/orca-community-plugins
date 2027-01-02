@@ -1883,11 +1883,23 @@
     "repoId": 1467246771,
     "firstSeen": "2027-01-01T02:20:17.463Z"
   },
+  "aishipcaptains.captain-bots@0.1.0": {
+    "commit": "1fa0571733434733e6446c200bf034d03330796f",
+    "contentHash": "1e6558b2f27fc352271a8e31f98605ee5e115b61fa1374cc3187ae47e1da89df",
+    "repoId": 1521053565,
+    "firstSeen": "2027-01-02T08:09:42.343Z"
+  },
   "aishipcaptains.captain-kanban@0.14.0": {
     "commit": "6121075c79dbb18275a831f14ea7a30aa19de37b",
     "contentHash": "9c677d860e8bf47dc4745ba8912b4e97b550cd679f55dee20956fb81b0c3fa06",
     "repoId": 1519743589,
     "firstSeen": "2027-01-02T00:09:56.617Z"
+  },
+  "aishipcaptains.captain-kanban@0.14.1": {
+    "commit": "0029b390e0d6670d258e0a91ca04d77b745e6648",
+    "contentHash": "80a9592208d8a0a16f4728fb813b4930520601becc0aa93f4cc1ef2f71ffe890",
+    "repoId": 1519743589,
+    "firstSeen": "2027-01-02T08:09:42.343Z"
   },
   "aishipcaptains.captain-kanban@0.5.0": {
     "commit": "dba43e433c839ad95b96681723c0847492dcf271",
@@ -14885,6 +14897,12 @@
     "repoId": 1518675624,
     "firstSeen": "2026-12-31T05:11:14.116Z"
   },
+  "filipemarruda.gitea@0.2.1": {
+    "commit": "6667b42033402af5638b62cfebb591479a1a9b64",
+    "contentHash": "ebe2280b8ffe3058d307e57c4b5ceb73f30966f940c4577e8fbd688bfe71b3d2",
+    "repoId": 1518675624,
+    "firstSeen": "2027-01-02T08:09:42.343Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -17602,6 +17620,12 @@
     "contentHash": "ff15ca39cfd3b7e849bd002477b36c85db064d36e84cb9c8c2370c9d3cac1626",
     "repoId": 1471693154,
     "firstSeen": "2026-12-04T11:18:03.707Z"
+  },
+  "hanzo-genji233.company-desk@1.0.0": {
+    "commit": "8f3721e1631fda01294fa1aeba3c4daf44020671",
+    "contentHash": "b99596734fd59bacbbe9715833b0528fe35604947cb9cfff80c6879577560d21",
+    "repoId": 1521424836,
+    "firstSeen": "2027-01-02T08:09:42.343Z"
   },
   "haofeng0705.dingtalk-chat@0.1.0": {
     "commit": "7c6d08eae9406d32d781987ca192d013d78206e6",
@@ -41500,6 +41524,12 @@
     "contentHash": "2e1c3712e0e62650486a1c200154f6bf7a75b3ec526a97e3cd687bc8ad25a04b",
     "repoId": 1513701739,
     "firstSeen": "2027-01-01T03:07:06.868Z"
+  },
+  "tonyjianchina.mission-board@1.8.3": {
+    "commit": "91b8e5185eb850a72cc912329814c09fd9dd329a",
+    "contentHash": "d49755995db029e698caeaa219a1d7249b4608adbd5870a9b1a6d6c630093aae",
+    "repoId": 1513701739,
+    "firstSeen": "2027-01-02T08:09:42.343Z"
   },
   "tonykey.dashboard-os@0.1.0": {
     "commit": "82f5674a59cfd9a6fcd6f6ee0d0f2300947866ad",
