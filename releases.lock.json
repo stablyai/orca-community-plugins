@@ -18119,6 +18119,12 @@
     "repoId": 1521239563,
     "firstSeen": "2027-01-02T05:08:48.331Z"
   },
+  "hiphapis.orcafe@0.3.0": {
+    "commit": "52450ad0169fd983cd40ee77865440e1c4e72562",
+    "contentHash": "748768d3e58321eb951c5da2d8c743d5c9a9cd10fa71ea199a235ec5ec166ff0",
+    "repoId": 1521239563,
+    "firstSeen": "2027-01-02T11:08:39.745Z"
+  },
   "hlhr202.argocd@1.0.0": {
     "commit": "88cf457ca71efa0adf98744f27d5723b55609003",
     "contentHash": "6fbcef89c2856270418ab959eb0c72e9432cd1954d3f70f3a1ae0f55065a872e",
@@ -36161,6 +36167,12 @@
     "repoId": 1448353112,
     "firstSeen": "2026-11-10T15:13:15.348Z"
   },
+  "rowan-jiang.thread-shelf@0.2.1": {
+    "commit": "e128601a984c0bc92df13be685998e04bf425bc7",
+    "contentHash": "b34b071e6ed19e9675ec6554d53fcf89751fa120e7432c40756c4fd97dbaf7a0",
+    "repoId": 1521540935,
+    "firstSeen": "2027-01-02T11:08:39.745Z"
+  },
   "royklo.rego-syntax@1.0.1": {
     "commit": "e7c0d3f730daea3996d0be3d87428c1fabe55456",
     "contentHash": "20f597a041cfdcbc30e65348cca7a427dd122afc3707326401df400820612531",
@@ -39400,6 +39412,12 @@
     "contentHash": "f4ed27e80e318f41aeff1f239e5f240cb72b39a95a5b73bca8ceb550ea43b971",
     "repoId": 1503915144,
     "firstSeen": "2026-12-31T07:42:40.469Z"
+  },
+  "soulbah.sbx-orca@2027.102.1": {
+    "commit": "ece01d355ac69bf939db99ec3ca326378628ae2b",
+    "contentHash": "1e6a7bb8126077034be18779426e84c894dba9ee54724ddb25c5c87b6ce4e6a2",
+    "repoId": 1503915144,
+    "firstSeen": "2027-01-02T11:08:39.745Z"
   },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
