@@ -15545,6 +15545,12 @@
     "repoId": 1519052100,
     "firstSeen": "2027-01-01T13:42:33.879Z"
   },
+  "game-dev-rta-club.agent-package-manager@0.18.0": {
+    "commit": "e6e730952c1bb0c33aede98a63120d3338275bb9",
+    "contentHash": "8697a7d169905ed5a795bb5e71b84202f53a2a097a359e6e2722a2cf580e4429",
+    "repoId": 1519052100,
+    "firstSeen": "2027-01-02T01:42:34.849Z"
+  },
   "game-dev-rta-club.github-agent-bridge@0.5.1": {
     "commit": "9b2cabe209a1e031145190e520af7fc5e6bd867a",
     "contentHash": "aed066b0dd79de722a8e231b6fbb396a76fd7af2c28b1421531e5130052ead05",
@@ -26200,6 +26206,12 @@
     "contentHash": "b746e1d27b270f85d7689bc9cb588c148db87f05d54c4d93eff72cfcae15331b",
     "repoId": 1521128908,
     "firstSeen": "2027-01-02T01:15:54.225Z"
+  },
+  "marcusvinicius-io.lid-awake@0.2.1": {
+    "commit": "c0e992c8cf785a0b5cf4fb629321e2bf41ba585a",
+    "contentHash": "f6e102f3a84fd97ac45e763e0f1d2640deb637497889d036348cde43a857eb31",
+    "repoId": 1521128908,
+    "firstSeen": "2027-01-02T01:42:34.849Z"
   },
   "markup-carve.carve-preview@0.2.0": {
     "commit": "e5f49c5ddf6050c874829f595ac6ef4cd700c3a6",
