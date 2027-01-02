@@ -5270,6 +5270,12 @@
     "repository": "InsForge/orca-instabox-plugin",
     "firstSeen": "2026-11-02T05:39:32.817Z"
   },
+  "intelheartprime.projects-sessions": {
+    "repoId": 1521367932,
+    "ownerId": 22171987,
+    "repository": "IntelHeartPrime/projects-sessions",
+    "firstSeen": "2027-01-02T06:10:34.937Z"
+  },
   "intelheartprime.todospace": {
     "repoId": 1506950570,
     "ownerId": 22171987,
@@ -6412,6 +6418,12 @@
     "ownerId": 76900515,
     "repository": "Lazarus-glhf/orca-notify-bridge",
     "firstSeen": "2026-12-28T09:10:20.513Z"
+  },
+  "lazy9sascha.modelier": {
+    "repoId": 1516287501,
+    "ownerId": 9911649,
+    "repository": "lazy9sascha/modelier",
+    "firstSeen": "2027-01-02T06:10:34.937Z"
   },
   "lazy9sascha.p-999k": {
     "repoId": 1462856636,
@@ -8856,10 +8868,13 @@
     "firstSeen": "2026-12-08T11:29:22.716Z"
   },
   "resolflow.resolflow-for-orca": {
-    "repoId": 1497461541,
+    "repoId": 1507189989,
     "ownerId": 369100588,
     "repository": "resolflow/resolflow-for-orca",
-    "firstSeen": "2026-12-20T17:44:03.265Z"
+    "firstSeen": "2026-12-20T17:44:03.265Z",
+    "previousRepoIds": [
+      1497461541
+    ]
   },
   "reworkio.rework-proof-and-scan": {
     "repoId": 1499657476,
