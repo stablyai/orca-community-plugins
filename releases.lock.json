@@ -2621,6 +2621,12 @@
     "repoId": 1511637323,
     "firstSeen": "2027-01-02T09:42:44.115Z"
   },
+  "allen0039.agy-scout@0.1.39": {
+    "commit": "06af1cf1488cc0dd0c7731f9dd2e5d221156b629",
+    "contentHash": "8934121c6c23c10ef8d2f6049aafaaae16926fce9e8a33301d06a6090af9b623",
+    "repoId": 1511637323,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
+  },
   "allen0039.agy-scout@0.1.4": {
     "commit": "9023c4749352923510923ca1a8d0abbc913ede70",
     "contentHash": "ce64b807884a230c90db17ec392f8d95b2be6a84e4d0f01edaa6ce3602cf3754",
@@ -11375,6 +11381,12 @@
     "repoId": 1499637465,
     "firstSeen": "2026-12-16T20:16:19.284Z"
   },
+  "dev-6845284.tram-kit@0.9.0": {
+    "commit": "46cd8e58cde9bfb05ea6eaf3fb81d6532caefcc3",
+    "contentHash": "9a83256eca5896befc7646ae359ac544f2fca5ccdb01f51e0383ebe874559a1e",
+    "repoId": 1499637465,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
+  },
   "devdog-lab.antigravity-usage@0.1.0": {
     "commit": "144d83b5ca012506958380e67a20ca0f876a6e5b",
     "contentHash": "170d1b75c397f0eac8ee376b125af377f66091d626bc614c94160768d2cb0c3b",
@@ -12994,6 +13006,12 @@
     "contentHash": "7d5597849b3cfae9f3d44abe52abf30eade851c0687cbe02b7505a3c697e1a66",
     "repoId": 1448741097,
     "firstSeen": "2026-12-31T18:42:14.670Z"
+  },
+  "ebbop.italiano@1.4.330": {
+    "commit": "9c4cd60b6e6edc1461271e24d34999638b5e518e",
+    "contentHash": "cc8ccfad9fee833c22f255a7ebf6409d818be28fe33af46b0f7364613e42207c",
+    "repoId": 1448741097,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
   },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
@@ -15449,6 +15467,12 @@
     "repoId": 1448043098,
     "firstSeen": "2026-12-31T11:42:43.775Z"
   },
+  "frehu.arbitrary-ui@0.25.0": {
+    "commit": "36b52965f49766be27753d81c63fb740c0353375",
+    "contentHash": "4b0aad5c33d291f1d194b3fb744dd3f748771ea1b89c131082063a6d18b66e5c",
+    "repoId": 1448043098,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
+  },
   "frehu.fresh-file-explorer@1.20.1": {
     "commit": "5bb4fb5d326fad15b3c6f849989a93999fa15991",
     "contentHash": "498d92b16630120d137a3f098b0a80209136eaa9262caf7f549627d86ae42b0e",
@@ -17645,11 +17669,23 @@
     "repoId": 1464655391,
     "firstSeen": "2027-01-01T23:13:29.026Z"
   },
+  "hakimsjo.github-actions-quota@0.1.1": {
+    "commit": "1cdceb72b6fab7622406d75cd9d703a3189a35a5",
+    "contentHash": "207a7850968924f707b9b3b1f0bce396ff1ccaa7497dcfbd67853e34308d1717",
+    "repoId": 1464655391,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
+  },
   "hakimsjo.github-workflows@0.1.0": {
     "commit": "2d249b4a6bc6856cf1621bc0f6907a99aee75d59",
     "contentHash": "fbc460be6f75af3083f1190c1645f2a3eb2b9c6998b537ddcaefba8ee5ea3041",
     "repoId": 1464698081,
     "firstSeen": "2027-01-01T23:13:29.026Z"
+  },
+  "hakimsjo.github-workflows@0.1.1": {
+    "commit": "af0182c141b206a906f5c95eccb88a2f8ea877a5",
+    "contentHash": "cf3ea7742466d1bbbbb20ca3dfee27ff600f900d55a7dcf45ee5e8628bb627d3",
+    "repoId": 1464698081,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
   },
   "hamntood.omega-theme@1.0.0": {
     "commit": "e736186469b06735e25231b7de7dae3a80f97283",
@@ -19744,6 +19780,12 @@
     "contentHash": "acdbf9fe5cc7773f2ff38cde4ecc362aece29c5870fee2ecb267f5e473e96304",
     "repoId": 1498921910,
     "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
+  "incipient-nodejs.multi-repo-git@1.0.1": {
+    "commit": "72c1e89cdac8e7735f69ffb8341f0193dfabb967",
+    "contentHash": "b7b5a32613f8e47b89a47ffa8973d25adbd792d7002b3b7c738c12a777871eef",
+    "repoId": 1521692983,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
   },
   "incompletebiped.localdock@0.1.0": {
     "commit": "ad2d82a22e76368d18495adfb7c0581ddf8ef0d9",
@@ -43834,6 +43876,12 @@
     "contentHash": "aca5193ecba012c4664e0f574d6058b050053edf1e5f1616f04078d86fa2b8fb",
     "repoId": 1500074142,
     "firstSeen": "2027-01-01T02:42:20.376Z"
+  },
+  "wilsonliu123.bot-fleet@0.13.4": {
+    "commit": "f24547787a87968b469f6321f5b82204a14cab27",
+    "contentHash": "359d2e7144bdd1b9ff3809a78f700a8c682e7efdfbd86eec39c302288723a6c4",
+    "repoId": 1500074142,
+    "firstSeen": "2027-01-02T12:18:31.424Z"
   },
   "wilsonliu123.bot-fleet@0.2.1": {
     "commit": "df0c82068cd0d9c4c3f1f8e257329bb59f4f6fd3",
