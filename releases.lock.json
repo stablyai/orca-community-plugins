@@ -9371,11 +9371,23 @@
     "repoId": 1513533908,
     "firstSeen": "2027-01-02T09:42:44.115Z"
   },
+  "cnxlx318.agent-canvas@0.1.92": {
+    "commit": "4c7732e7c7533919cc01cb953a8230f109d4c8ac",
+    "contentHash": "d60e1f60fd9ab6e7266a7ef530bf363e66288c6988c1037e317843d50a978dbf",
+    "repoId": 1513533908,
+    "firstSeen": "2027-01-02T15:21:52.209Z"
+  },
   "cnzgray.agent-swarm@0.1.0": {
     "commit": "aa1cb706dbfaba5d99a534c832eb51cab70efef9",
     "contentHash": "8f4016474e38c69fca1aa35fcaf928e2c02571ed1e19c5f8207e8de679b49e05",
     "repoId": 1518251970,
     "firstSeen": "2026-12-30T15:16:25.513Z"
+  },
+  "cnzgray.agent-swarm@0.10.0": {
+    "commit": "30d8905c44635c2733e0a1c30a94790da638bb96",
+    "contentHash": "eb4d2d1c7d46d75c86198d74afdf2b670cd531dc2e5bf87a34cc75eb6c8a863b",
+    "repoId": 1518251970,
+    "firstSeen": "2027-01-02T15:21:52.209Z"
   },
   "cnzgray.agent-swarm@0.2.0": {
     "commit": "e08ee2687ba17171a93e9bb33adf458c70620bb5",
@@ -12328,6 +12340,12 @@
     "contentHash": "a1c4d32308798404fff2428606ab5e2c9dbbf3f43d96c011adb78fada21d7cbd",
     "repoId": 1510526955,
     "firstSeen": "2026-12-24T19:08:54.172Z"
+  },
+  "dreamaeiou.bot-short-msg@0.1.0": {
+    "commit": "71de86c66a84cdfc497c75a2373a583e4467bf27",
+    "contentHash": "8d8dfaa24094e1bc6f35d97b20a75e76a19865b85a1c793180793571bf7d72f3",
+    "repoId": 1521886780,
+    "firstSeen": "2027-01-02T15:21:52.209Z"
   },
   "drecchia.http-bridge@0.1.0": {
     "commit": "f6c0626da8d9c97bb503b7059779230616ff9695",
@@ -41746,6 +41764,12 @@
     "contentHash": "7e91fd3340fef413b79367795f4c45fd022d50b1618a5edb88f7f19bf42427bd",
     "repoId": 1513619491,
     "firstSeen": "2027-01-01T18:10:03.678Z"
+  },
+  "timofeevx.python-test-explorer@0.15.3": {
+    "commit": "6f83ab588f3de4dde66736192df74d4106c3f5af",
+    "contentHash": "54d9eaccf175dfa23692aa3a5016350b65c2c96f254286101190bf5a457b0361",
+    "repoId": 1513619491,
+    "firstSeen": "2027-01-02T15:21:52.209Z"
   },
   "tinphancr7.markdown-vista@2.3.0": {
     "commit": "adba2a473cef9d05bcbbb67a74e40b28159bff2c",
